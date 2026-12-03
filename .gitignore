@@ -5,3 +5,4 @@
 /Obj/
 /Builds/
 *.csproj
+*.sln
