@@ -88,6 +88,7 @@ public sealed class BackgammonGame : MonoBehaviour
         if (!ComputerTurn || busy || moveTimeLeft > 0 || winner >= 0 || offer || Time.unscaledTime < computerAt)
             return;
 
+        if (!rolled)
     }
 
     void ResetGame()
