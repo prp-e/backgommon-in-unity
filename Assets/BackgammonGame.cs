@@ -112,3 +112,4 @@ public sealed class BackgammonGame : MonoBehaviour
         winner = side;
         score[side] += value;
         result = Name(side) + " wins · " + kind + " · +" + value;
+    }
