@@ -279,3 +279,4 @@ public sealed class BackgammonGame : MonoBehaviour
         }
 
         if (winner >= 0)
+        {
