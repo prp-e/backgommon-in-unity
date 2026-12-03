@@ -185,3 +185,4 @@ public sealed class BackgammonGame : MonoBehaviour
         else
             Fill(rect, side == 0 ? ivory : new Color32(113, 56, 44, 255));
     }
+
