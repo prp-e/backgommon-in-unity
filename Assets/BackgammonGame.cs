@@ -151,6 +151,7 @@ public sealed class BackgammonGame : MonoBehaviour
         cube *= 2;
         owner = 1 - player;
         offer = false;
+        computerAt = Time.unscaledTime + .45f;
 
     IEnumerator Roll()
     {
