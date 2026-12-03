@@ -361,6 +361,7 @@ public sealed class BackgammonGame : MonoBehaviour
         for (int side = 0; side < 2; side++)
         {
             Rect tray = Tray(side);
+            bool selectable = side == player && canMove && legal.Exists(move => move.From == selected && move.To == BackgammonRules.Off);
             Stack(BackgammonRules.Bar, side);
             Rect tray = new Rect(847, side == 0 ? 397 : 154, 71, 204);
             GUI.Box(tray, "");
