@@ -207,3 +207,4 @@ public sealed class BackgammonGame : MonoBehaviour
         for (int x = -1; x <= 1; x++)
         {
             bool pip = x == 0 && y == 0 && value % 2 == 1 ||
+                x == y && x != 0 && value >= 2 ||
