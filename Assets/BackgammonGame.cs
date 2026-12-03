@@ -8,3 +8,4 @@ public sealed class BackgammonGame : MonoBehaviour
     readonly List<int> dice = new List<int>();
     List<BackgammonRules.Move> legal = new List<BackgammonRules.Move>();
     readonly int[] score = new int[2];
+    readonly int[] faces = new int[2];
