@@ -189,7 +189,7 @@ public sealed class BackgammonGame : MonoBehaviour
     void Stack(int point, int side)
     {
         int count = Count(point, side);
-        bool inFlight = animation > 0 && ((point == hiddenPoint && side == moving) ||
+        bool inFlight = moveTimeLeft > 0 && ((point == hiddenPoint && side == moving) ||
             (hit && point == BackgammonRules.Bar && side == 1 - moving));
         for (int i = 0; i < count - (inFlight ? 1 : 0); i++)
             Checker(Slot(point, side, i), side, point == BackgammonRules.Off ? 33 : 43);
