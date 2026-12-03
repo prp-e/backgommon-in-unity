@@ -168,3 +168,4 @@ public sealed class BackgammonGame : MonoBehaviour
         var rect = PointRect(point);
         int step = Mathf.Min(40, 170 / Mathf.Max(4, Count(point, side) - 1));
         return new Vector2(rect.center.x, point >= 12 ? rect.y + 24 + index * step : rect.yMax - 24 - index * step);
+    }
