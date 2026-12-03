@@ -124,6 +124,7 @@ public sealed class BackgammonGame : MonoBehaviour
     }
 
     BackgammonRules.Move ChooseComputerMove()
+    {
 
     IEnumerator Roll()
     {
