@@ -123,3 +123,4 @@ public sealed class BackgammonGame : MonoBehaviour
         return Mathf.Max(0, board.Points[point] * BackgammonRules.Sign(side));
     }
 
+    void SelectPoint(int point)
