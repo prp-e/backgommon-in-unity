@@ -10,3 +10,4 @@ public sealed class BackgammonRules
 
     public readonly struct Move
     {
+        public readonly int From, To, Die;
