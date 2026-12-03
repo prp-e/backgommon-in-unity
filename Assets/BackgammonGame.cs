@@ -178,3 +178,4 @@ public sealed class BackgammonGame : MonoBehaviour
     }
 
     void Checker(Vector2 center, int side, float size = 43)
+    {
