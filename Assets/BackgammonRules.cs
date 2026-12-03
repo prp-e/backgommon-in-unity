@@ -159,3 +159,4 @@ public sealed class BackgammonRules
         for (int i = 0; i < 6; i++)
             if (Points[Point(winner, i)] * Sign(loser) > 0)
                 return 3;
+        return 2;
