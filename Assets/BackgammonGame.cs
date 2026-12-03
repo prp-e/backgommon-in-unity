@@ -175,7 +175,7 @@ public sealed class BackgammonGame : MonoBehaviour
         }
         busy = false;
         if (opening)
-            player = faces[0] > faces[1] ? 0 : 1;
+        {
         opening = false;
         rolled = true;
         dice.AddRange(faces);
