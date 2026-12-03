@@ -161,3 +161,4 @@ public sealed class BackgammonRules
                 return 3;
         return 2;
     }
+}
