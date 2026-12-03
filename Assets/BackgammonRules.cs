@@ -144,3 +144,4 @@ public sealed class BackgammonRules
                 best = System.Math.Max(best, 1 + next.MaxMoves(player, remaining));
                 if (best == dice.Count)
                     return best;
+            }
