@@ -66,3 +66,4 @@ public sealed class BackgammonGame : MonoBehaviour
         opening = true;
         rolled = offer = false;
     }
+
