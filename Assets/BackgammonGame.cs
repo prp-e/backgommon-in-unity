@@ -378,6 +378,7 @@ public sealed class BackgammonGame : MonoBehaviour
             Die(new Vector2(302, 381), faces[1], secondUsed);
             if (rolled && faces[0] == faces[1])
                 GUI.Label(new Rect(326, 365, 61, 32), $"×{dice.Count}", small);
+        }
         if (moveTimeLeft > 0)
         {
             float t = Mathf.SmoothStep(0, 1, 1 - moveTimeLeft);
