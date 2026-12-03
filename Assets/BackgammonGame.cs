@@ -97,3 +97,4 @@ public sealed class BackgammonGame : MonoBehaviour
         selected = legal.Exists(move => move.From == BackgammonRules.Bar) ? BackgammonRules.Bar : -1;
     }
 
+    void EndTurn()
