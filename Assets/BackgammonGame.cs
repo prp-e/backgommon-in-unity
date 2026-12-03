@@ -255,6 +255,7 @@ public sealed class BackgammonGame : MonoBehaviour
         RefreshMoves();
         if (board.BorneOff[player] == 15)
         {
+            int multiplier = board.WinMultiplier(player);
     Rect PointRect(int point)
     {
         bool top = point >= 12;
