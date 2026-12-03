@@ -376,6 +376,7 @@ public sealed class BackgammonGame : MonoBehaviour
             bool secondUsed = rolled && !dice.Contains(faces[1]);
             Die(new Vector2(247, 381), faces[0], firstUsed);
             Die(new Vector2(302, 381), faces[1], secondUsed);
+            if (rolled && faces[0] == faces[1])
         if (moveTimeLeft > 0)
         {
             float t = Mathf.SmoothStep(0, 1, 1 - moveTimeLeft);
