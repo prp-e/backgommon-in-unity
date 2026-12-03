@@ -153,3 +153,4 @@ public sealed class BackgammonRules
     {
         int loser = 1 - winner;
         if (BorneOff[loser] > 0)
+            return 1;
