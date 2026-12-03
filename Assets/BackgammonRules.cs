@@ -31,3 +31,4 @@ public sealed class BackgammonRules
         Points[16] = -3;
         Points[18] = -5;
     }
+
