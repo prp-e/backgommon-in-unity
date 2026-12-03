@@ -285,6 +285,7 @@ public sealed class BackgammonGame : MonoBehaviour
         float radius = current ? 24 : 21;
         if (current)
             radius += Mathf.Sin(Time.unscaledTime * 5) * 1.5f;
+        Fill(new Rect(top.x - radius, top.y - radius, radius * 2, radius * 2),
     void OnGUI()
     {
         if (title == null)
