@@ -47,3 +47,4 @@ public sealed class BackgammonRules
         int sign = Sign(player);
         if (OnBar[player] > 0)
         {
+            int target = Point(player, 24 - die);
