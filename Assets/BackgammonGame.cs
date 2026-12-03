@@ -135,3 +135,4 @@ public sealed class BackgammonGame : MonoBehaviour
             hit = point < 24 && Count(point, 1 - player) == 1;
             if (hit)
                 hitFrom = Slot(point, 1 - player, 0);
+            board.Apply(player, move);
