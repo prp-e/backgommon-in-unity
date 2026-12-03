@@ -67,6 +67,7 @@ public sealed class BackgammonGame : MonoBehaviour
         for (int y = 0; y < size; y++)
         for (int x = 0; x < size; x++)
         {
+            float radius = Vector2.Distance(new Vector2(x, y), new Vector2(31.5f, 31.5f));
     void Update()
     {
         moveTimeLeft = Mathf.MoveTowards(moveTimeLeft, 0, Time.unscaledDeltaTime / .32f);
