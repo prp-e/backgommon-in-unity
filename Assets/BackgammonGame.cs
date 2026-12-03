@@ -143,6 +143,7 @@ public sealed class BackgammonGame : MonoBehaviour
             best = move;
             bestValue = value;
         }
+        return best;
 
     IEnumerator Roll()
     {
