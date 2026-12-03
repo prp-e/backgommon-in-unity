@@ -229,3 +229,4 @@ public sealed class BackgammonGame : MonoBehaviour
         {
             title = Style(GUI.skin.label, 34, ivory, TextAnchor.MiddleLeft);
             title.fontStyle = FontStyle.Bold;
+            label = Style(GUI.skin.label, 17, ivory, TextAnchor.MiddleLeft);
