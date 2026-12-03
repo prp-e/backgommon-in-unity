@@ -350,6 +350,7 @@ public sealed class BackgammonGame : MonoBehaviour
             {
                 DrawPoint(rect, point, new Color32(244, 215, 136, 155));
                 var marker = new Vector2(rect.center.x, point >= 12 ? rect.yMax - 23 : rect.y + 23);
+                Fill(new Rect(marker.x - 6, marker.y - 6, 12, 12), ivory, circle);
             Stack(point, 0);
             Stack(point, 1);
         }
