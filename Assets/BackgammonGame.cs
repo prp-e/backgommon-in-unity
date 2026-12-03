@@ -114,3 +114,4 @@ public sealed class BackgammonGame : MonoBehaviour
         result = Name(side) + " wins · " + kind + " · +" + value;
     }
 
+    int Count(int point, int side)
