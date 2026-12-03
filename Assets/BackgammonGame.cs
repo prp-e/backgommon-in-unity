@@ -300,6 +300,7 @@ public sealed class BackgammonGame : MonoBehaviour
         GUI.DrawTextureWithTexCoords(rect, triangles, new Rect(0, top ? 0 : 1, 1, top ? 1 : -1));
         GUI.color = Color.white;
     }
+
     void OnGUI()
     {
         if (title == null)
