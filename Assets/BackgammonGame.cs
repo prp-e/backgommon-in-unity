@@ -275,6 +275,7 @@ public sealed class BackgammonGame : MonoBehaviour
         return GUI.Button(rect, text, primary ? action : button);
     }
 
+    void MarkSelection(int point, bool canMove)
     void OnGUI()
     {
         if (title == null)
