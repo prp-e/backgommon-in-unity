@@ -121,3 +121,4 @@ public sealed class BackgammonRules
                 best.Add(move);
             }
         }
+        if (maxUsed == 1 && dice.Count == 2 && dice[0] != dice[1] &&
