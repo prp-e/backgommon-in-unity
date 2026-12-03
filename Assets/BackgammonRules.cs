@@ -118,3 +118,4 @@ public sealed class BackgammonRules
                     best.Clear();
                     maxUsed = used;
                 }
+                best.Add(move);
