@@ -280,6 +280,7 @@ public sealed class BackgammonGame : MonoBehaviour
         int count = Count(point, player);
         if (!canMove || count == 0 || !legal.Exists(move => move.From == point))
             return;
+        bool current = selected == point;
     void OnGUI()
     {
         if (title == null)
