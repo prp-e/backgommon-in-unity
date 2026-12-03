@@ -248,3 +248,4 @@ public sealed class BackgammonGame : MonoBehaviour
         Fill(new Rect(42, 117, 793, 528), boardArt == null ? new Color32(47, 81, 64, 255) : Color.white, boardArt);
         Fill(new Rect(413, 137, 52, 488), new Color32(55, 39, 31, 230));
         for (int point = 0; point < 24; point++)
+        {
