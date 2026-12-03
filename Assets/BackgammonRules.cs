@@ -49,3 +49,4 @@ public sealed class BackgammonRules
         {
             int target = Point(player, 24 - die);
             if (Points[target] * sign >= -1)
+                yield return new Move(Bar, target, die);
