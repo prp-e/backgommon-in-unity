@@ -296,3 +296,4 @@ public sealed class BackgammonGame : MonoBehaviour
                 Finish(player, cube, "Double declined");
             return;
         }
+
