@@ -329,6 +329,7 @@ public sealed class BackgammonGame : MonoBehaviour
             GUI.Label(new Rect(43, 82, 850, 34), "Artwork failed to load. Reimport the three textures in Assets/Resources.", label);
             return;
         }
+        ScoreCard(new Rect(577, 27, 162, 46), 0);
         string status = winner >= 0 ? result : offer ? Name(1 - player) + ", accept the double?" :
             opening ? (faces[0] > 0 && !busy ? "Opening tie. Roll again." : "Opening roll · one die per side") :
             Name(player) + (rolled ? (legal.Count == 0 ? " · turn complete" : " · dice left " + string.Join("  ", dice)) : " · roll or double");
