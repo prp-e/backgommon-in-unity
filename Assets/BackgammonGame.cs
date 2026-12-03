@@ -232,7 +232,6 @@ public sealed class BackgammonGame : MonoBehaviour
             if (move.From != selected || move.To != point)
                 continue;
             PlayMove(move);
-            }
             return;
         }
         selected = legal.Exists(move => move.From == point) ? point : -1;
