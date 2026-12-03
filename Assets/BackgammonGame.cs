@@ -199,3 +199,4 @@ public sealed class BackgammonGame : MonoBehaviour
     {
         if (value == 0)
             return;
+        Matrix4x4 before = GUI.matrix;
