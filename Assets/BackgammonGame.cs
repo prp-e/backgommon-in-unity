@@ -210,3 +210,4 @@ public sealed class BackgammonGame : MonoBehaviour
                 x == y && x != 0 && value >= 2 ||
                 x == -y && x != 0 && value >= 4 ||
                 y == 0 && x != 0 && value == 6;
+            if (pip)
