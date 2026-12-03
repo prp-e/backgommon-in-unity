@@ -191,3 +191,4 @@ public sealed class BackgammonGame : MonoBehaviour
         int count = Count(point, side);
         bool inFlight = animation > 0 && ((point == hiddenPoint && side == moving) ||
             (hit && point == BackgammonRules.Bar && side == 1 - moving));
+        for (int i = 0; i < count - (inFlight ? 1 : 0); i++)
