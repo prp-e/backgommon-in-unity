@@ -202,6 +202,7 @@ public sealed class BackgammonGame : MonoBehaviour
         rolled = false;
         player = 1 - player;
         openingTurn = false;
+        computerAt = Time.unscaledTime + .55f;
         dice.Clear();
         legal.Clear();
         selected = -1;
