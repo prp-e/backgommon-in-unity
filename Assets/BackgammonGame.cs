@@ -107,3 +107,4 @@ public sealed class BackgammonGame : MonoBehaviour
         faces[0] = faces[1] = 0;
     }
 
+    void Finish(int side, int value, string kind)
