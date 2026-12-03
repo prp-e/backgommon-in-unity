@@ -519,7 +519,7 @@ public sealed class BackgammonGame : MonoBehaviour
                     SelectPoint(point);
             }
         }
-        string hint = opening ? "The higher die determines who goes first." :
+        string hint = opening ? "The lower die determines who goes first." : ComputerTurn ? "" :
             !rolled || legal.Count == 0 ? "" : selected < 0 ? "Select a ringed checker." : "Choose a highlighted point or the off tray.";
         GUI.Label(new Rect(495, 662, 422, 30), hint, caption);
     }
