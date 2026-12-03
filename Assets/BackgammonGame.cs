@@ -258,3 +258,4 @@ public sealed class BackgammonGame : MonoBehaviour
             Stack(point, 1);
         }
 
+        for (int side = 0; side < 2; side++)
