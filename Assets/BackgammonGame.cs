@@ -55,3 +55,4 @@ public sealed class BackgammonGame : MonoBehaviour
         animation = Mathf.MoveTowards(animation, 0, Time.unscaledDeltaTime / .32f);
     }
 
+    void ResetGame()
