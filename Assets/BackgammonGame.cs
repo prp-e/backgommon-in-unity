@@ -77,3 +77,4 @@ public sealed class BackgammonGame : MonoBehaviour
             faces[0] = Random.Range(1, 7);
             faces[1] = Random.Range(1, 7);
             yield return new WaitForSecondsRealtime(.035f + i * .006f);
+        }
