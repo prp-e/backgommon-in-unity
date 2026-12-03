@@ -245,3 +245,4 @@ public sealed class BackgammonGame : MonoBehaviour
             Name(player) + (rolled ? (legal.Count == 0 ? " · turn complete" : " · dice left " + string.Join("  ", dice)) : " · roll or double");
         GUI.Label(new Rect(43, 74, 650, 37), status, label);
         GUI.Label(new Rect(765, 75, 135, 32), $"Cube {cube} · {(owner < 0 ? "Center" : Name(owner))}", small);
+        Fill(new Rect(42, 117, 793, 528), boardArt == null ? new Color32(47, 81, 64, 255) : Color.white, boardArt);
