@@ -116,3 +116,4 @@ public sealed class BackgammonGame : MonoBehaviour
 
     int Count(int point, int side)
     {
+        if (point == BackgammonRules.Bar)
