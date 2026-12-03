@@ -461,7 +461,7 @@ public sealed class BackgammonGame : MonoBehaviour
             Die(new Vector2(302, 381), faces[1], secondUsed);
             if (opening || openingTurn)
             {
-                GUI.Label(new Rect(219, 345, 56, 14), Name(0), small);
+                GUI.Label(new Rect(205, 340, 84, 22), Name(0), small);
                 GUI.Label(new Rect(274, 345, 56, 14), Name(1), small);
             }
             if (rolled && faces[0] == faces[1])
