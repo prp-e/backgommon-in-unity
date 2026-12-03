@@ -140,3 +140,4 @@ public sealed class BackgammonGame : MonoBehaviour
             if (hit)
                 hitTo = Slot(BackgammonRules.Bar, 1 - player, Count(BackgammonRules.Bar, 1 - player) - 1);
             animation = 1;
+            dice.Remove(move.Die);
