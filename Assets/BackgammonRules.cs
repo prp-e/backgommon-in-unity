@@ -120,3 +120,4 @@ public sealed class BackgammonRules
                 }
                 best.Add(move);
             }
+        }
