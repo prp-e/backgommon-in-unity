@@ -20,3 +20,4 @@ public sealed class BackgammonGame : MonoBehaviour
     float animation;
     Vector2 travelFrom, travelTo, hitFrom, hitTo;
     int moving = -1, hiddenPoint = -1;
+    bool hit;
