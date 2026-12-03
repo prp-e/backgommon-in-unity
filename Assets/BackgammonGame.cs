@@ -248,6 +248,7 @@ public sealed class BackgammonGame : MonoBehaviour
         board.Apply(player, move);
         travelTo = Slot(move.To, player, Count(move.To, player) - 1);
         if (hit)
+            hitTo = Slot(BackgammonRules.Bar, 1 - player, Count(BackgammonRules.Bar, 1 - player) - 1);
     Rect PointRect(int point)
     {
         bool top = point >= 12;
