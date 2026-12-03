@@ -271,6 +271,7 @@ public sealed class BackgammonGame : MonoBehaviour
         var rect = new Rect(x, 655, 166, 42);
         bool hovered = rect.Contains(Event.current.mousePosition);
         Fill(rect, primary || hovered ? gold : edge);
+        Fill(new Rect(x + 1, 656, 164, 40), primary ? (hovered ? ivory : gold) : panel);
     void OnGUI()
     {
         if (title == null)
