@@ -413,7 +413,7 @@ public sealed class BackgammonGame : MonoBehaviour
         ScoreCard(new Rect(577, 27, 162, 46), 0);
         ScoreCard(new Rect(751, 27, 166, 46), 1);
         string status = winner >= 0 ? result : offer ? Name(1 - player) + ", accept the double?" :
-            busy ? "Rolling…" : opening ? (faces[0] > 0 ? "Opening tie. Roll again." : "Opening roll · one die per side") :
+            busy ? "Rolling…" : opening ? (faces[0] > 0 ? "Opening tie · roll again" : "Opening roll · one die per side") :
             Name(player) + (rolled ? (legal.Count == 0 ?
                 (dice.Count == 0 ? " · turn complete" : " · no legal moves") : " · " + dice.Count + " moves remaining") : " to roll");
         GUI.Label(new Rect(43, 76, 550, 32), status, label);
