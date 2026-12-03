@@ -191,7 +191,7 @@ public sealed class BackgammonGame : MonoBehaviour
         if (point == BackgammonRules.Off)
             return new Vector2(882, side == 0 ? 585 - index * 10 : 179 + index * 10);
         if (point == BackgammonRules.Bar)
-            return new Vector2(439, side == 0 ? 421 + index * 14 : 341 - index * 14);
+            return new Vector2(439, side == 0 ? 418 + index * 11 : 346 - index * 11);
         var rect = PointRect(point);
         int step = Mathf.Min(40, 170 / Mathf.Max(4, Count(point, side) - 1));
         return new Vector2(rect.center.x, point >= 12 ? rect.y + 24 + index * step : rect.yMax - 24 - index * step);
