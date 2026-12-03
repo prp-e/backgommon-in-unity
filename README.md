@@ -22,3 +22,4 @@ The board, checkers, and die textures were created using built-in image generati
 - Checkers: ivory and dark mahogany discs with turned rings on transparency.
 - Die: blank ivory face with rounded corners on transparency.
 
+Rules reference [U.S. Backgammon Federation](https://usbgf.org/backgammon-basics-how-to-play/).
