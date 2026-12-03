@@ -288,6 +288,7 @@ public sealed class BackgammonGame : MonoBehaviour
         Fill(new Rect(top.x - radius, top.y - radius, radius * 2, radius * 2),
             current ? gold : new Color(gold.r, gold.g, gold.b, .58f), ring);
     }
+
     void OnGUI()
     {
         if (title == null)
