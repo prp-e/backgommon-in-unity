@@ -70,3 +70,4 @@ public sealed class BackgammonGame : MonoBehaviour
     string Name(int side) => side == 0 ? "Ivory" : "Mahogany";
 
     IEnumerator Roll()
+    {
