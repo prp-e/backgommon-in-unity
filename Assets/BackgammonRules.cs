@@ -60,3 +60,4 @@ public sealed class BackgammonRules
             if (Points[source] * sign <= 0)
                 continue;
             if (highest < 0)
+                highest = relative;
