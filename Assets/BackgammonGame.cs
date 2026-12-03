@@ -309,7 +309,7 @@ public sealed class BackgammonGame : MonoBehaviour
             title.fontStyle = FontStyle.Bold;
             label = Style(GUI.skin.label, 18, ivory, TextAnchor.MiddleLeft);
             caption = Style(GUI.skin.label, 14, muted, TextAnchor.MiddleLeft);
-            button = Style(GUI.skin.button, 16, ivory, TextAnchor.MiddleCenter);
+            small = Style(GUI.skin.label, 13, ivory, TextAnchor.MiddleCenter);
         }
 
         Fill(new Rect(0, 0, Screen.width, Screen.height), ink);
