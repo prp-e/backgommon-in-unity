@@ -252,6 +252,7 @@ public sealed class BackgammonGame : MonoBehaviour
         moveTimeLeft = 1;
         computerAt = Time.unscaledTime + .65f;
         dice.Remove(move.Die);
+        RefreshMoves();
     Rect PointRect(int point)
     {
         bool top = point >= 12;
