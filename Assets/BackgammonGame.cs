@@ -17,6 +17,7 @@ public sealed class BackgammonGame : MonoBehaviour
     Color ivory = new Color32(246, 232, 199, 255);
     Color gold = new Color32(218, 179, 105, 255);
     readonly Color ink = new Color32(15, 23, 21, 255);
+    readonly Color panel = new Color32(28, 40, 35, 255);
     float moveTimeLeft;
     Vector2 travelFrom, travelTo, hitFrom, hitTo;
     int moving = -1, hiddenPoint = -1;
