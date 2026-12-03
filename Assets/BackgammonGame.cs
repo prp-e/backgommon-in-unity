@@ -12,3 +12,4 @@ public sealed class BackgammonGame : MonoBehaviour
     Texture2D boardArt, checkerArt, dieArt, triangles;
     GUIStyle title, label, button, small;
     int player, selected = -1, winner = -1, cube = 1, owner = -1;
+    bool opening = true, rolled, busy, offer;
