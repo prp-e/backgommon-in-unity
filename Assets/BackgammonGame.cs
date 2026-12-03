@@ -139,7 +139,7 @@ public sealed class BackgammonGame : MonoBehaviour
             travelTo = Slot(point, player, Count(point, player) - 1);
             if (hit)
                 hitTo = Slot(BackgammonRules.Bar, 1 - player, Count(BackgammonRules.Bar, 1 - player) - 1);
-            animation = 1;
+            moveTimeLeft = 1;
             dice.Remove(move.Die);
             RefreshMoves();
             if (board.BorneOff[player] == 15)
