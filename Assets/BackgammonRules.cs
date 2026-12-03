@@ -44,3 +44,4 @@ public sealed class BackgammonRules
 
     IEnumerable<Move> Steps(int player, int die)
     {
+        int sign = Sign(player);
