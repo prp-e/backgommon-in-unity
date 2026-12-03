@@ -140,6 +140,7 @@ public sealed class BackgammonGame : MonoBehaviour
                 value -= 8;
             if (value <= bestValue)
                 continue;
+            best = move;
 
     IEnumerator Roll()
     {
