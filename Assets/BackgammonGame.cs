@@ -123,7 +123,7 @@ public sealed class BackgammonGame : MonoBehaviour
         return total;
     }
 
-    string Name(int side) => side == 0 ? "Ivory" : "Mahogany";
+    BackgammonRules.Move ChooseComputerMove()
 
     IEnumerator Roll()
     {
