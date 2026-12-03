@@ -294,3 +294,4 @@ public sealed class BackgammonGame : MonoBehaviour
             }
             if (GUI.Button(new Rect(226, 658, 175, 40), "Concede game", button))
                 Finish(player, cube, "Double declined");
+            return;
