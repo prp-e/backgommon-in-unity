@@ -195,3 +195,4 @@ public sealed class BackgammonGame : MonoBehaviour
             Checker(Slot(point, side, i), side, point == BackgammonRules.Off ? 33 : 43);
     }
 
+    void Die(Vector2 center, int value)
