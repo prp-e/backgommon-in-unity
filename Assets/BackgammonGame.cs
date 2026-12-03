@@ -179,6 +179,7 @@ public sealed class BackgammonGame : MonoBehaviour
             int starter = BackgammonRules.OpeningWinner(faces[0], faces[1]);
             if (starter < 0)
                 yield break;
+            player = starter;
         rolled = true;
         dice.AddRange(faces);
         if (faces[0] == faces[1])
