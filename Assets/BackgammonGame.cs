@@ -10,7 +10,7 @@ public sealed class BackgammonGame : MonoBehaviour
     readonly int[] score = new int[2];
     readonly int[] faces = new int[2];
     Texture2D boardArt, checkerArt, dieArt, triangles, circle, ring;
-    GUIStyle title, label, button, small;
+    GUIStyle title, label, button, small, caption, center, action;
     int player, selected = -1, winner = -1, cube = 1, owner = -1;
     bool opening = true, rolled, busy, offer;
     string result;
