@@ -11,3 +11,4 @@ public sealed class BackgammonGame : MonoBehaviour
     readonly int[] faces = new int[2];
     Texture2D boardArt, checkerArt, dieArt, triangles;
     GUIStyle title, label, button, small;
+    int player, selected = -1, winner = -1, cube = 1, owner = -1;
