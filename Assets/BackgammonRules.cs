@@ -48,3 +48,4 @@ public sealed class BackgammonRules
         if (OnBar[player] > 0)
         {
             int target = Point(player, 24 - die);
+            if (Points[target] * sign >= -1)
