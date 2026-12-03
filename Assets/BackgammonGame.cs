@@ -301,3 +301,4 @@ public sealed class BackgammonGame : MonoBehaviour
         {
             if (GUI.Button(new Rect(42, 658, 175, 40), "Roll dice", button))
                 StartCoroutine(Roll());
+            if (!opening && cube < 64 && (owner < 0 || owner == player) &&
