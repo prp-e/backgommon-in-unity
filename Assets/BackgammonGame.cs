@@ -170,3 +170,4 @@ public sealed class BackgammonGame : MonoBehaviour
         return new Vector2(rect.center.x, point >= 12 ? rect.y + 24 + index * step : rect.yMax - 24 - index * step);
     }
 
+    void Fill(Rect rect, Color color, Texture texture = null)
