@@ -113,3 +113,4 @@ public sealed class BackgammonRules
                 int used = 1 + next.MaxMoves(player, remaining);
                 if (used < maxUsed)
                     continue;
+                if (used > maxUsed)
