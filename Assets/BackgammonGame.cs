@@ -115,3 +115,4 @@ public sealed class BackgammonGame : MonoBehaviour
     }
 
     int Count(int point, int side)
+    {
