@@ -93,3 +93,4 @@ public sealed class BackgammonGame : MonoBehaviour
 
     void RefreshMoves()
     {
+        legal = board.LegalMoves(player, dice);
