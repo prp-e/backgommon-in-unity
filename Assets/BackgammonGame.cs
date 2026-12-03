@@ -33,3 +33,4 @@ public sealed class BackgammonGame : MonoBehaviour
             cameraObject.AddComponent<Camera>().clearFlags = CameraClearFlags.SolidColor;
         }
     }
+
