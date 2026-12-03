@@ -110,3 +110,4 @@ public sealed class BackgammonGame : MonoBehaviour
     void Finish(int side, int value, string kind)
     {
         winner = side;
+        score[side] += value;
