@@ -193,3 +193,4 @@ public sealed class BackgammonGame : MonoBehaviour
             (hit && point == BackgammonRules.Bar && side == 1 - moving));
         for (int i = 0; i < count - (inFlight ? 1 : 0); i++)
             Checker(Slot(point, side, i), side, point == BackgammonRules.Off ? 33 : 43);
+    }
