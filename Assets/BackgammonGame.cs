@@ -402,7 +402,7 @@ public sealed class BackgammonGame : MonoBehaviour
                 owner = 1 - player;
                 offer = false;
             }
-            if (GUI.Button(new Rect(226, 658, 175, 40), "Concede game", button))
+            if (Control(219, "Concede game"))
                 Finish(player, cube, "Double declined");
             return;
         }
