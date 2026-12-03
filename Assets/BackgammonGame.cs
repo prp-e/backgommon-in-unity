@@ -272,3 +272,4 @@ public sealed class BackgammonGame : MonoBehaviour
         if (animation > 0)
         {
             float t = Mathf.SmoothStep(0, 1, 1 - animation);
+            Vector2 lift = Vector2.up * (Mathf.Sin(t * Mathf.PI) * 35);
