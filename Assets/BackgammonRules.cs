@@ -108,3 +108,4 @@ public sealed class BackgammonRules
             remaining.RemoveAt(i);
             foreach (Move move in Steps(player, die))
             {
+                var next = new BackgammonRules(this);
