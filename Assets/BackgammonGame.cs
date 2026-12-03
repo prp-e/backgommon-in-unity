@@ -26,3 +26,4 @@ public sealed class BackgammonGame : MonoBehaviour
     static void Boot()
     {
         if (FindFirstObjectByType<BackgammonGame>() == null)
+            new GameObject("Backgammon").AddComponent<BackgammonGame>();
