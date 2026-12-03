@@ -422,7 +422,7 @@ public sealed class BackgammonGame : MonoBehaviour
         GUI.Label(new Rect(738, 76, 184, 32), $"Cube {cube} · {(owner < 0 ? "Centered" : Name(owner))}", small);
         Fill(new Rect(41, 126, 795, 526), new Color(0, 0, 0, .38f));
         Fill(new Rect(42, 117, 793, 528), Color.white, boardArt);
-        bool canMove = rolled && moveTimeLeft <= 0 && winner < 0;
+        bool canMove = rolled && moveTimeLeft <= 0 && winner < 0 && !ComputerTurn;
         for (int point = 0; point < 24; point++)
         {
             Rect rect = PointRect(point);
