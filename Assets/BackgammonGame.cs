@@ -136,6 +136,7 @@ public sealed class BackgammonGame : MonoBehaviour
                 value += 20;
             else if (Count(move.To, Computer) == 1)
                 value += 12;
+            if (move.From != BackgammonRules.Bar && Count(move.From, Computer) == 2)
 
     IEnumerator Roll()
     {
