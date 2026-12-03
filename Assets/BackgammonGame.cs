@@ -177,3 +177,4 @@ public sealed class BackgammonGame : MonoBehaviour
         GUI.color = Color.white;
     }
 
+    void Checker(Vector2 center, int side, float size = 43)
