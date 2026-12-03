@@ -254,6 +254,7 @@ public sealed class BackgammonGame : MonoBehaviour
         dice.Remove(move.Die);
         RefreshMoves();
         if (board.BorneOff[player] == 15)
+        {
     Rect PointRect(int point)
     {
         bool top = point >= 12;
