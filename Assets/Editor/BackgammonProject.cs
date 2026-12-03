@@ -9,3 +9,4 @@ public static class BackgammonProject
     [MenuItem("Backgammon/Create playable scene")]
     public static void CreateScene()
     {
+        var scene = EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
