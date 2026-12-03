@@ -166,3 +166,4 @@ public sealed class BackgammonGame : MonoBehaviour
         if (point == BackgammonRules.Bar)
             return new Vector2(439, side == 0 ? 421 + index * 14 : 341 - index * 14);
         var rect = PointRect(point);
+        int step = Mathf.Min(40, 170 / Mathf.Max(4, Count(point, side) - 1));
