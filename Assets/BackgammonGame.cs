@@ -323,7 +323,7 @@ public sealed class BackgammonGame : MonoBehaviour
         float scale = Mathf.Min(Screen.width / 960f, Screen.height / 720f);
         GUI.matrix = Matrix4x4.TRS(new Vector3((Screen.width - 960 * scale) / 2, (Screen.height - 720 * scale) / 2, 0),
             Quaternion.identity, new Vector3(scale, scale, 1));
-        GUI.Label(new Rect(42, 18, 475, 53), "Backgammon", title);
+        GUI.Label(new Rect(42, 14, 470, 63), "Backgammon", title);
         GUI.Label(new Rect(613, 24, 305, 46), $"Ivory {score[0]}     ·     Mahogany {score[1]}", label);
         string status = winner >= 0 ? result : offer ? Name(1 - player) + ", accept the double?" :
             opening ? (faces[0] > 0 && !busy ? "Opening tie. Roll again." : "Opening roll · one die per side") :
