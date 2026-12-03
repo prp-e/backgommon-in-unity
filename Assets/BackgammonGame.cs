@@ -235,6 +235,7 @@ public sealed class BackgammonGame : MonoBehaviour
         }
         var shade = new Color(1, 1, 1, dim ? .35f : 1f);
         Fill(new Rect(center.x - 22, center.y - 19, 44, 44), new Color(0, 0, 0, .4f), dieArt);
+        Fill(new Rect(center.x - 22, center.y - 22, 44, 44), shade, dieArt);
         for (int y = -1; y <= 1; y++)
         for (int x = -1; x <= 1; x++)
         {
