@@ -145,3 +145,4 @@ public sealed class BackgammonGame : MonoBehaviour
             if (board.BorneOff[player] == 15)
             {
                 int multiplier = board.WinMultiplier(player);
+                Finish(player, cube * multiplier, multiplier == 3 ? "Backgammon" : multiplier == 2 ? "Gammon" : "Single");
