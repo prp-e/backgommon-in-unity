@@ -257,6 +257,7 @@ public sealed class BackgammonGame : MonoBehaviour
     }
 
     void ScoreCard(Rect bounds, int side)
+    {
     void OnGUI()
     {
         if (title == null)
