@@ -120,6 +120,7 @@ public sealed class BackgammonGame : MonoBehaviour
         int total = board.OnBar[side] * 25;
         for (int relative = 0; relative < 24; relative++)
             total += Count(BackgammonRules.Point(side, relative), side) * (relative + 1);
+        return total;
     }
 
     string Name(int side) => side == 0 ? "Ivory" : "Mahogany";
