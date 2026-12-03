@@ -283,3 +283,4 @@ public sealed class BackgammonGame : MonoBehaviour
             if (GUI.Button(new Rect(42, 658, 175, 40), "Next game", button))
                 ResetGame();
             return;
+        }
