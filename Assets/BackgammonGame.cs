@@ -305,3 +305,4 @@ public sealed class BackgammonGame : MonoBehaviour
                 GUI.Button(new Rect(226, 658, 175, 40), "Offer double", button))
                 offer = true;
         }
+
