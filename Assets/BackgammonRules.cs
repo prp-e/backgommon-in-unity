@@ -132,3 +132,4 @@ public sealed class BackgammonRules
         int best = 0;
         var seen = new HashSet<int>();
         for (int i = 0; i < dice.Count; i++)
+        {
