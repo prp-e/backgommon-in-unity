@@ -125,3 +125,4 @@ public sealed class BackgammonGame : MonoBehaviour
 
     void SelectPoint(int point)
     {
+        foreach (var move in legal)
