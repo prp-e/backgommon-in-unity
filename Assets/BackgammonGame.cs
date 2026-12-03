@@ -498,6 +498,7 @@ public sealed class BackgammonGame : MonoBehaviour
             if (opening && faces[0] == 0 && score[0] == 0 && score[1] == 0 &&
                 Control(219, solo ? "Two players" : "Vs computer"))
                 solo = !solo;
+            if (CanDouble && Control(219, "Offer double"))
         }
 
         if (rolled && moveTimeLeft <= 0)
