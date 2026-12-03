@@ -240,3 +240,4 @@ public sealed class BackgammonGame : MonoBehaviour
             Quaternion.identity, new Vector3(scale, scale, 1));
         GUI.Label(new Rect(42, 18, 475, 53), "Backgammon", title);
         GUI.Label(new Rect(613, 24, 305, 46), $"Ivory {score[0]}     ·     Mahogany {score[1]}", label);
+        string status = winner >= 0 ? result : offer ? Name(1 - player) + ", accept the double?" :
