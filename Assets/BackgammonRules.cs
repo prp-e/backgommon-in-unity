@@ -40,6 +40,7 @@ public sealed class BackgammonRules
     }
 
     public static int OpeningWinner(int first, int second) => first == second ? -1 : first < second ? 0 : 1;
+
     public static int Sign(int player) => player == 0 ? 1 : -1;
     public static int Point(int player, int relative) => player == 0 ? relative : 23 - relative;
 
