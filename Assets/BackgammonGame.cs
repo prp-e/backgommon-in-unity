@@ -94,3 +94,4 @@ public sealed class BackgammonGame : MonoBehaviour
     void RefreshMoves()
     {
         legal = board.LegalMoves(player, dice);
+        selected = legal.Exists(move => move.From == BackgammonRules.Bar) ? BackgammonRules.Bar : -1;
