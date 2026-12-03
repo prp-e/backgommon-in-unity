@@ -336,7 +336,7 @@ public sealed class BackgammonGame : MonoBehaviour
             Name(player) + (rolled ? (legal.Count == 0 ?
                 (dice.Count == 0 ? " · turn complete" : " · no legal moves") : " · " + dice.Count + " moves remaining") : " to roll");
         GUI.Label(new Rect(43, 76, 550, 32), status, label);
-        Fill(new Rect(42, 117, 793, 528), boardArt == null ? new Color32(47, 81, 64, 255) : Color.white, boardArt);
+        GUI.Label(new Rect(738, 76, 184, 32), $"Cube {cube} · {(owner < 0 ? "Centered" : Name(owner))}", small);
         Fill(new Rect(413, 137, 52, 488), new Color32(55, 39, 31, 230));
         for (int point = 0; point < 24; point++)
         {
