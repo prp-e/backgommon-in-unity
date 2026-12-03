@@ -68,3 +68,4 @@ public sealed class BackgammonRules
                 if (Points[target] * sign >= -1)
                     yield return new Move(source, target, die);
             }
+            else if (highest < 6 && (destination == -1 || relative == highest))
