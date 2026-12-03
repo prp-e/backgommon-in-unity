@@ -322,3 +322,4 @@ public sealed class BackgammonGame : MonoBehaviour
                 Fill(rect, new Color(gold.r, gold.g, gold.b, target || selected == point ? .32f : .11f));
                 if (GUI.Button(rect, GUIContent.none, GUIStyle.none))
                     SelectPoint(point);
+            }
