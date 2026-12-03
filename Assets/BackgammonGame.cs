@@ -186,3 +186,4 @@ public sealed class BackgammonGame : MonoBehaviour
             Fill(rect, side == 0 ? ivory : new Color32(113, 56, 44, 255));
     }
 
+    void Stack(int point, int side)
