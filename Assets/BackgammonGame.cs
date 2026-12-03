@@ -45,3 +45,4 @@ public sealed class BackgammonGame : MonoBehaviour
         {
             float halfWidth = 31.5f * y / 127f;
             for (int x = 0; x < 64; x++)
+                triangles.SetPixel(x, y, new Color(1, 1, 1, Mathf.Clamp01(halfWidth - Mathf.Abs(x - 31.5f) + .5f)));
