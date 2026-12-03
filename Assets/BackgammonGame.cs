@@ -162,6 +162,7 @@ public sealed class BackgammonGame : MonoBehaviour
             Finish(player, cube, "Double declined");
         else
             AcceptDouble();
+    }
 
     IEnumerator Roll()
     {
