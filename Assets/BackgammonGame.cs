@@ -91,3 +91,4 @@ public sealed class BackgammonGame : MonoBehaviour
         RefreshMoves();
     }
 
+    void RefreshMoves()
