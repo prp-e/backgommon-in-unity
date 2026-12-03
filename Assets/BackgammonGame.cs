@@ -285,3 +285,4 @@ public sealed class BackgammonGame : MonoBehaviour
             return;
         }
         if (offer)
+        {
