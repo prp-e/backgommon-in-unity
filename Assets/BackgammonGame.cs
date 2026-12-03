@@ -271,7 +271,7 @@ public sealed class BackgammonGame : MonoBehaviour
         Die(new Vector2(198, 380), faces[1]);
         if (moveTimeLeft > 0)
         {
-            float t = Mathf.SmoothStep(0, 1, 1 - animation);
+            float t = Mathf.SmoothStep(0, 1, 1 - moveTimeLeft);
             Vector2 lift = Vector2.up * (Mathf.Sin(t * Mathf.PI) * 35);
             Checker(Vector2.Lerp(travelFrom, travelTo, t) - lift, moving);
             if (hit)
