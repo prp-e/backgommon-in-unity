@@ -370,7 +370,7 @@ public sealed class BackgammonGame : MonoBehaviour
         }
         MarkSelection(BackgammonRules.Bar, canMove);
 
-        Die(new Vector2(136, 380), faces[0]);
+        if (faces[0] > 0)
         Die(new Vector2(198, 380), faces[1]);
         if (moveTimeLeft > 0)
         {
