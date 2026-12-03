@@ -9,7 +9,7 @@ public sealed class BackgammonGame : MonoBehaviour
     List<BackgammonRules.Move> legal = new List<BackgammonRules.Move>();
     readonly int[] score = new int[2];
     readonly int[] faces = new int[2];
-    Texture2D boardArt, checkerArt, dieArt, triangles;
+    Texture2D boardArt, checkerArt, dieArt, triangles, circle, ring;
     GUIStyle title, label, button, small;
     int player, selected = -1, winner = -1, cube = 1, owner = -1;
     bool opening = true, rolled, busy, offer;
