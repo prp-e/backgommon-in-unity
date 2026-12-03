@@ -152,3 +152,4 @@ public sealed class BackgammonRules
     public int WinMultiplier(int winner)
     {
         int loser = 1 - winner;
+        if (BorneOff[loser] > 0)
