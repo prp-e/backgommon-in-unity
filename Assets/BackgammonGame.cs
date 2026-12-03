@@ -222,3 +222,4 @@ public sealed class BackgammonGame : MonoBehaviour
         style.normal.textColor = color;
         return style;
     }
+
