@@ -316,3 +316,4 @@ public sealed class BackgammonGame : MonoBehaviour
                 bool source = legal.Exists(move => move.From == index);
                 bool target = legal.Exists(move => move.From == selected && move.To == index);
                 if (!source && !target)
+                    continue;
