@@ -250,3 +250,4 @@ public sealed class BackgammonGame : MonoBehaviour
         for (int point = 0; point < 24; point++)
         {
             Rect rect = PointRect(point);
+            GUI.color = point % 2 == 0 ? new Color32(220, 184, 125, 225) : new Color32(129, 59, 43, 235);
