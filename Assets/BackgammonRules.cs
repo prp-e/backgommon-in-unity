@@ -145,3 +145,4 @@ public sealed class BackgammonRules
                 if (best == dice.Count)
                     return best;
             }
+        }
