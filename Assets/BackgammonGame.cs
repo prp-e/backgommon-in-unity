@@ -35,3 +35,4 @@ public sealed class BackgammonGame : MonoBehaviour
     }
 
     void Awake()
+    {
