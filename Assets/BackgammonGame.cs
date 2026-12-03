@@ -257,6 +257,7 @@ public sealed class BackgammonGame : MonoBehaviour
         {
             int multiplier = board.WinMultiplier(player);
             Finish(player, cube * multiplier, multiplier == 3 ? "Backgammon" : multiplier == 2 ? "Gammon" : "Single");
+        }
     Rect PointRect(int point)
     {
         bool top = point >= 12;
