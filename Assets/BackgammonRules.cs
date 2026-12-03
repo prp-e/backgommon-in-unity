@@ -36,3 +36,4 @@ public sealed class BackgammonRules
     {
         other.Points.CopyTo(Points, 0);
         other.OnBar.CopyTo(OnBar, 0);
+        other.BorneOff.CopyTo(BorneOff, 0);
