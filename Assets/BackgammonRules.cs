@@ -51,3 +51,4 @@ public sealed class BackgammonRules
             if (Points[target] * sign >= -1)
                 yield return new Move(Bar, target, die);
             yield break;
+        }
