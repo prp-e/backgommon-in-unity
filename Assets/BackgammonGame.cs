@@ -129,3 +129,4 @@ public sealed class BackgammonGame : MonoBehaviour
         {
             if (move.From != selected || move.To != point)
                 continue;
+            moving = player;
