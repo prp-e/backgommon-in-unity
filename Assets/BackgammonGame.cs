@@ -142,3 +142,4 @@ public sealed class BackgammonGame : MonoBehaviour
             animation = 1;
             dice.Remove(move.Die);
             RefreshMoves();
+            if (board.BorneOff[player] == 15)
