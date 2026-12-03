@@ -261,6 +261,7 @@ public sealed class BackgammonGame : MonoBehaviour
         bool active = !opening && (winner == side || (winner < 0 && player == side));
         Fill(bounds, active ? gold : edge);
         Fill(new Rect(bounds.x + 1, bounds.y + 1, bounds.width - 2, bounds.height - 2), panel);
+        Checker(new Vector2(bounds.x + 23, bounds.center.y), side, 26);
     void OnGUI()
     {
         if (title == null)
