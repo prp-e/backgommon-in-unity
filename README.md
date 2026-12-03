@@ -8,3 +8,4 @@ A 2D hot-seat backgammon game for two people sharing one computer. It keeps a ru
 2. Open **Assets/Backgammon.unity** and press **Play**.
 3. Click **Roll dice** for the opening roll. Select a highlighted checker, then a highlighted destination. Click **End turn** when the turn is complete.
 
+Ivory moves toward point 1 and Mahogany moves toward point 24. Hit checkers must reenter from the bar first. Click your off tray when it is highlighted. Before rolling, the player who owns the cube can offer a double. Either player can offer when the cube is centered.
