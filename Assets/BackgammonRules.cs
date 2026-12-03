@@ -33,3 +33,4 @@ public sealed class BackgammonRules
     }
 
     BackgammonRules(BackgammonRules other)
+    {
