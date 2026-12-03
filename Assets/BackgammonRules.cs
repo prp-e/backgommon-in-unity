@@ -52,3 +52,4 @@ public sealed class BackgammonRules
                 yield return new Move(Bar, target, die);
             yield break;
         }
+
