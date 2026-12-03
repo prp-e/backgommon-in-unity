@@ -6,7 +6,7 @@ A 2D backgammon game with a computer opponent and an optional local two-player m
 
 1. In Unity Hub, add this repository folder as a project and open it with Unity 6.3 (6000.3.18f1).
 2. Open **Assets/Backgammon.unity** and press **Play**.
-3. Click **Roll dice** for the opening roll. Select a highlighted checker, then a highlighted destination. Click **End turn** when the turn is complete.
+3. Click **Starter roll** to roll one die per side. The lower roll starts and uses both dice for the first turn. Roll again on a tie. Choose **Two players** before the first roll to play locally. Select a highlighted checker, then a highlighted destination. Click **End turn** when the turn is complete.
 
 Ivory moves toward point 1 and Mahogany moves toward point 24. Hit checkers must reenter from the bar first. Click your off tray when it is highlighted. Before rolling, the player who owns the cube can offer a double. Either player can offer when the cube is centered.
 
