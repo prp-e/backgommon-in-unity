@@ -347,6 +347,7 @@ public sealed class BackgammonGame : MonoBehaviour
             int index = point;
             bool target = canMove && legal.Exists(move => move.From == selected && move.To == index);
             if (target)
+            {
             Stack(point, 0);
             Stack(point, 1);
         }
