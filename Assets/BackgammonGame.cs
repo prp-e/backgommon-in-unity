@@ -268,6 +268,7 @@ public sealed class BackgammonGame : MonoBehaviour
 
     bool Control(float x, string text, bool primary = false)
     {
+        var rect = new Rect(x, 655, 166, 42);
     void OnGUI()
     {
         if (title == null)
