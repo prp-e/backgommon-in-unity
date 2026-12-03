@@ -8,3 +8,4 @@ public static class BackgammonProject
 
     [MenuItem("Backgammon/Create playable scene")]
     public static void CreateScene()
+    {
