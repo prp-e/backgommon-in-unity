@@ -282,6 +282,7 @@ public sealed class BackgammonGame : MonoBehaviour
             return;
         bool current = selected == point;
         Vector2 top = Slot(point, player, count - 1);
+        float radius = current ? 24 : 21;
     void OnGUI()
     {
         if (title == null)
