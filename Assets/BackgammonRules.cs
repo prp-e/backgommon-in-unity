@@ -56,3 +56,4 @@ public sealed class BackgammonRules
         int highest = -1;
         for (int relative = 23; relative >= 0; relative--)
         {
+            int source = Point(player, relative);
