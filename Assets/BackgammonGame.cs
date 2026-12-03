@@ -61,6 +61,7 @@ public sealed class BackgammonGame : MonoBehaviour
 
     Texture2D Disc(bool outline)
     {
+        const int size = 64;
     void Update()
     {
         moveTimeLeft = Mathf.MoveTowards(moveTimeLeft, 0, Time.unscaledDeltaTime / .32f);
