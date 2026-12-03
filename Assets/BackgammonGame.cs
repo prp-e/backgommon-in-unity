@@ -155,3 +155,4 @@ public sealed class BackgammonGame : MonoBehaviour
     Rect PointRect(int point)
     {
         bool top = point >= 12;
+        int column = top ? point - 12 : 11 - point;
