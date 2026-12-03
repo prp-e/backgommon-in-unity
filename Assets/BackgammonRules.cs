@@ -107,3 +107,4 @@ public sealed class BackgammonRules
             var remaining = new List<int>(dice);
             remaining.RemoveAt(i);
             foreach (Move move in Steps(player, die))
+            {
