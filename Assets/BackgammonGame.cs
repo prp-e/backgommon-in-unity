@@ -299,3 +299,4 @@ public sealed class BackgammonGame : MonoBehaviour
 
         if (!busy && !rolled)
         {
+            if (GUI.Button(new Rect(42, 658, 175, 40), "Roll dice", button))
