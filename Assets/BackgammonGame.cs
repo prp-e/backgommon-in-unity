@@ -459,6 +459,7 @@ public sealed class BackgammonGame : MonoBehaviour
             bool secondUsed = rolled && !dice.Contains(faces[1]);
             Die(new Vector2(247, 381), faces[0], firstUsed);
             Die(new Vector2(302, 381), faces[1], secondUsed);
+            if (opening || openingTurn)
             if (rolled && faces[0] == faces[1])
                 GUI.Label(new Rect(326, 365, 61, 32), $"×{dice.Count}", small);
         }
