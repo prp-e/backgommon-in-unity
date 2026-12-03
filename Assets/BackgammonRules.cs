@@ -125,3 +125,4 @@ public sealed class BackgammonRules
             best.Exists(move => move.Die == System.Math.Max(dice[0], dice[1])))
             best.RemoveAll(move => move.Die == System.Math.Min(dice[0], dice[1]));
         return best;
+    }
