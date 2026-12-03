@@ -63,3 +63,4 @@ public sealed class BackgammonGame : MonoBehaviour
         faces[0] = faces[1] = 0;
         selected = winner = owner = -1;
         cube = 1;
+        opening = true;
