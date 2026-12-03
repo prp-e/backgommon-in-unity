@@ -50,3 +50,4 @@ public sealed class BackgammonGame : MonoBehaviour
         triangles.Apply();
     }
 
+    void Update()
