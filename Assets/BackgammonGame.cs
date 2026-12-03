@@ -293,6 +293,7 @@ public sealed class BackgammonGame : MonoBehaviour
 
     Rect BarSlot(int side) => new Rect(418, side == 0 ? 399 : 156, 42, 211);
 
+    void DrawPoint(Rect rect, int point, Color tint)
     void OnGUI()
     {
         if (title == null)
