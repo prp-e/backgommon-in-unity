@@ -90,3 +90,4 @@ public sealed class BackgammonGame : MonoBehaviour
             dice.AddRange(faces);
         RefreshMoves();
     }
+
