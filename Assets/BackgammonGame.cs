@@ -345,7 +345,7 @@ public sealed class BackgammonGame : MonoBehaviour
             Rect rect = PointRect(point);
             DrawPoint(rect, point, point % 2 == 0 ? new Color32(212, 171, 108, 222) : new Color32(115, 55, 43, 235));
             int index = point;
-            GUI.color = Color.white;
+            bool target = canMove && legal.Exists(move => move.From == selected && move.To == index);
             GUI.Label(new Rect(rect.x, point >= 12 ? 132 : 608, rect.width, 22), (point + 1).ToString(), small);
             Stack(point, 0);
             Stack(point, 1);
