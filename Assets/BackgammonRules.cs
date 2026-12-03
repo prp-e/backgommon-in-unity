@@ -83,3 +83,4 @@ public sealed class BackgammonRules
         if (move.To == Off)
         {
             BorneOff[player]++;
+            return;
