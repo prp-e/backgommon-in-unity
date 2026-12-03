@@ -266,3 +266,4 @@ public sealed class BackgammonGame : MonoBehaviour
             GUI.Label(new Rect(tray.x, tray.y - 28, tray.width, 25), $"Off {board.BorneOff[side]}/15", small);
             Stack(BackgammonRules.Off, side);
         }
+
