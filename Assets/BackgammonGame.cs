@@ -60,3 +60,4 @@ public sealed class BackgammonGame : MonoBehaviour
         board = new BackgammonRules();
         dice.Clear();
         legal.Clear();
+        faces[0] = faces[1] = 0;
