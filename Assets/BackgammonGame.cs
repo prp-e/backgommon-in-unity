@@ -214,3 +214,4 @@ public sealed class BackgammonGame : MonoBehaviour
                 Fill(new Rect(center.x + x * 11 - 3, center.y + y * 11 - 3, 6, 6), ink);
         }
         GUI.matrix = before;
+    }
