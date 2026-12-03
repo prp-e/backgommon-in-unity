@@ -75,3 +75,4 @@ public sealed class BackgammonGame : MonoBehaviour
         for (int i = 0; i < 10; i++)
         {
             faces[0] = Random.Range(1, 7);
+            faces[1] = Random.Range(1, 7);
