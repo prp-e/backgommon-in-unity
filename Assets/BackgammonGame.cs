@@ -230,7 +230,7 @@ public sealed class BackgammonGame : MonoBehaviour
         Vector2 center = position;
         if (busy)
         {
-        Fill(new Rect(center.x - 26, center.y - 26, 52, 52), dieArt == null ? ivory : Color.white, dieArt);
+            center.y -= Mathf.Abs(Mathf.Sin(phase)) * 12;
         for (int y = -1; y <= 1; y++)
         for (int x = -1; x <= 1; x++)
         {
