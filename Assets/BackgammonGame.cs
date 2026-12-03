@@ -58,3 +58,4 @@ public sealed class BackgammonGame : MonoBehaviour
     void ResetGame()
     {
         board = new BackgammonRules();
+        dice.Clear();
