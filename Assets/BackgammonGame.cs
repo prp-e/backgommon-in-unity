@@ -274,6 +274,7 @@ public sealed class BackgammonGame : MonoBehaviour
         Fill(new Rect(x + 1, 656, 164, 40), primary ? (hovered ? ivory : gold) : panel);
         return GUI.Button(rect, text, primary ? action : button);
     }
+
     void OnGUI()
     {
         if (title == null)
