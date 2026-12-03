@@ -20,3 +20,4 @@ public sealed class BackgammonRules
         }
     }
 
+    public BackgammonRules()
