@@ -135,3 +135,4 @@ public sealed class BackgammonRules
         {
             if (!seen.Add(dice[i]))
                 continue;
+            var remaining = new List<int>(dice);
