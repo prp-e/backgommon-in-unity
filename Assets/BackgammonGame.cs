@@ -235,3 +235,4 @@ public sealed class BackgammonGame : MonoBehaviour
         }
 
         Fill(new Rect(0, 0, Screen.width, Screen.height), ink);
+        float scale = Mathf.Min(Screen.width / 960f, Screen.height / 720f);
