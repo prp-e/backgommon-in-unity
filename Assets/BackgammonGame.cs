@@ -267,6 +267,7 @@ public sealed class BackgammonGame : MonoBehaviour
     }
 
     bool Control(float x, string text, bool primary = false)
+    {
     void OnGUI()
     {
         if (title == null)
