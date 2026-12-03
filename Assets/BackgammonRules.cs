@@ -130,3 +130,4 @@ public sealed class BackgammonRules
     int MaxMoves(int player, List<int> dice)
     {
         int best = 0;
+        var seen = new HashSet<int>();
