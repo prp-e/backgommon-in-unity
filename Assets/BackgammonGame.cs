@@ -6,3 +6,4 @@ public sealed class BackgammonGame : MonoBehaviour
 {
     BackgammonRules board = new BackgammonRules();
     readonly List<int> dice = new List<int>();
+    List<BackgammonRules.Move> legal = new List<BackgammonRules.Move>();
