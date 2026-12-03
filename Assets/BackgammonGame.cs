@@ -20,6 +20,7 @@ public sealed class BackgammonGame : MonoBehaviour
     readonly Color panel = new Color32(28, 40, 35, 255);
     readonly Color edge = new Color32(76, 80, 59, 255);
     readonly Color muted = new Color32(179, 187, 162, 255);
+    bool artworkReady;
     float moveTimeLeft;
     Vector2 travelFrom, travelTo, hitFrom, hitTo;
     int moving = -1, hiddenPoint = -1;
