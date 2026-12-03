@@ -496,7 +496,7 @@ public sealed class BackgammonGame : MonoBehaviour
             if (Control(42, opening ? "Starter roll" : "Roll dice", true))
                 StartCoroutine(Roll());
             if (opening && faces[0] == 0 && score[0] == 0 && score[1] == 0 &&
-                Control(219, "Offer double"))
+                Control(219, solo ? "Two players" : "Vs computer"))
                 offer = true;
         }
 
