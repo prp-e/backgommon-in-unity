@@ -105,3 +105,4 @@ public sealed class BackgammonRules
             if (!seen.Add(die))
                 continue;
             var remaining = new List<int>(dice);
+            remaining.RemoveAt(i);
