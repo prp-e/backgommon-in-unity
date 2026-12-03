@@ -278,3 +278,4 @@ public sealed class BackgammonGame : MonoBehaviour
                 Checker(Vector2.Lerp(hitFrom, hitTo, t) - lift, 1 - moving);
         }
 
+        if (winner >= 0)
