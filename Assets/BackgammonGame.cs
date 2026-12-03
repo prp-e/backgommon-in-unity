@@ -158,3 +158,4 @@ public sealed class BackgammonGame : MonoBehaviour
         int column = top ? point - 12 : 11 - point;
         return new Rect(119 + column * 49 + (column >= 6 ? 52 : 0), top ? 161 : 396, 48, 206);
     }
+
