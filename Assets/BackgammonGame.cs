@@ -86,6 +86,7 @@ public sealed class BackgammonGame : MonoBehaviour
     {
         moveTimeLeft = Mathf.MoveTowards(moveTimeLeft, 0, Time.unscaledDeltaTime / .32f);
         if (!ComputerTurn || busy || moveTimeLeft > 0 || winner >= 0 || offer || Time.unscaledTime < computerAt)
+            return;
     }
 
     void ResetGame()
