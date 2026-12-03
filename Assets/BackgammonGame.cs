@@ -162,3 +162,4 @@ public sealed class BackgammonGame : MonoBehaviour
     Vector2 Slot(int point, int side, int index)
     {
         if (point == BackgammonRules.Off)
+            return new Vector2(882, side == 0 ? 574 - index * 10 : 187 + index * 10);
