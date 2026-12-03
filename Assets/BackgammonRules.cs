@@ -149,3 +149,4 @@ public sealed class BackgammonRules
         return best;
     }
 
+    public int WinMultiplier(int winner)
