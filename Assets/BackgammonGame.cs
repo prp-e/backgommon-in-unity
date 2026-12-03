@@ -205,3 +205,4 @@ public sealed class BackgammonGame : MonoBehaviour
         Fill(new Rect(center.x - 26, center.y - 26, 52, 52), dieArt == null ? ivory : Color.white, dieArt);
         for (int y = -1; y <= 1; y++)
         for (int x = -1; x <= 1; x++)
+        {
