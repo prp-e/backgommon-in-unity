@@ -306,3 +306,4 @@ public sealed class BackgammonGame : MonoBehaviour
                 offer = true;
         }
 
+        if (rolled && animation <= 0)
