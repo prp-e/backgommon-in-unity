@@ -243,3 +243,4 @@ public sealed class BackgammonGame : MonoBehaviour
         string status = winner >= 0 ? result : offer ? Name(1 - player) + ", accept the double?" :
             opening ? (faces[0] > 0 && !busy ? "Opening tie. Roll again." : "Opening roll · one die per side") :
             Name(player) + (rolled ? (legal.Count == 0 ? " · turn complete" : " · dice left " + string.Join("  ", dice)) : " · roll or double");
+        GUI.Label(new Rect(43, 74, 650, 37), status, label);
