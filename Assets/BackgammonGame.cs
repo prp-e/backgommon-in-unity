@@ -262,3 +262,4 @@ public sealed class BackgammonGame : MonoBehaviour
         {
             Stack(BackgammonRules.Bar, side);
             Rect tray = new Rect(847, side == 0 ? 397 : 154, 71, 204);
+            GUI.Box(tray, "");
