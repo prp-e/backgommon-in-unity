@@ -125,6 +125,7 @@ public sealed class BackgammonGame : MonoBehaviour
 
     BackgammonRules.Move ChooseComputerMove()
     {
+        var best = legal[0];
 
     IEnumerator Roll()
     {
