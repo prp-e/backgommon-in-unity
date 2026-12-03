@@ -180,3 +180,4 @@ public sealed class BackgammonGame : MonoBehaviour
     void Checker(Vector2 center, int side, float size = 43)
     {
         var rect = new Rect(center.x - size / 2, center.y - size / 2, size, size);
+        if (checkerArt != null)
