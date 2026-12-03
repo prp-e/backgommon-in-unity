@@ -63,6 +63,7 @@ public sealed class BackgammonGame : MonoBehaviour
     {
         const int size = 64;
         var texture = new Texture2D(size, size, TextureFormat.RGBA32, false);
+        texture.wrapMode = TextureWrapMode.Clamp;
     void Update()
     {
         moveTimeLeft = Mathf.MoveTowards(moveTimeLeft, 0, Time.unscaledDeltaTime / .32f);
