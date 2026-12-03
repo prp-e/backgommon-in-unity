@@ -128,6 +128,7 @@ public sealed class BackgammonGame : MonoBehaviour
         var best = legal[0];
         int bestValue = int.MinValue;
         foreach (var move in legal)
+        {
 
     IEnumerator Roll()
     {
