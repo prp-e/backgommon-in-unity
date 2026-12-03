@@ -114,3 +114,4 @@ public sealed class BackgammonRules
                 if (used < maxUsed)
                     continue;
                 if (used > maxUsed)
+                {
