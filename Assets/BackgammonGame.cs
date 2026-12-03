@@ -210,7 +210,6 @@ public sealed class BackgammonGame : MonoBehaviour
             new Color(0, 0, 0, .46f), circle);
         var rect = new Rect(center.x - size / 2, center.y - size / 2, size, size);
         GUI.DrawTextureWithTexCoords(rect, checkerArt, new Rect(side * .5f, 0, .5f, 1));
-            Fill(rect, side == 0 ? ivory : new Color32(113, 56, 44, 255));
     }
 
     void Stack(int point, int side)
