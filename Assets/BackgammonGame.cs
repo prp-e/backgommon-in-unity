@@ -502,7 +502,7 @@ public sealed class BackgammonGame : MonoBehaviour
                 OfferDouble();
         }
 
-        if (rolled && moveTimeLeft <= 0)
+        if (canMove)
         {
             if (legal.Count == 0 && Control(42, "End turn", true))
                 EndTurn();
