@@ -232,7 +232,6 @@ public sealed class BackgammonGame : MonoBehaviour
             if (move.From != selected || move.To != point)
                 continue;
             PlayMove(move);
-            RefreshMoves();
             if (board.BorneOff[player] == 15)
             {
                 int multiplier = board.WinMultiplier(player);
