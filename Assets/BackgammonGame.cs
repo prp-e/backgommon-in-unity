@@ -295,6 +295,7 @@ public sealed class BackgammonGame : MonoBehaviour
 
     void DrawPoint(Rect rect, int point, Color tint)
     {
+        bool top = point >= 12;
     void OnGUI()
     {
         if (title == null)
