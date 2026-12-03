@@ -355,6 +355,7 @@ public sealed class BackgammonGame : MonoBehaviour
             GUI.Label(new Rect(rect.x, point >= 12 ? 130 : 617, rect.width, 22), (point + 1).ToString(), small);
             Stack(point, 0);
             Stack(point, 1);
+            MarkSelection(point, canMove);
         }
 
         for (int side = 0; side < 2; side++)
