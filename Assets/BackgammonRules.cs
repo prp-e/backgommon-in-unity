@@ -7,3 +7,4 @@ public sealed class BackgammonRules
     public readonly int[] Points = new int[24];
     public readonly int[] OnBar = new int[2];
     public readonly int[] BorneOff = new int[2];
+
