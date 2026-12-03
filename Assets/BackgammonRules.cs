@@ -9,3 +9,4 @@ public sealed class BackgammonRules
     public readonly int[] BorneOff = new int[2];
 
     public readonly struct Move
+    {
