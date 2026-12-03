@@ -148,3 +148,4 @@ public sealed class BackgammonRules
         }
         return best;
     }
+
