@@ -131,3 +131,4 @@ public sealed class BackgammonGame : MonoBehaviour
                 continue;
             moving = player;
             hiddenPoint = point;
+            travelFrom = Slot(move.From, player, Count(move.From, player) - 1);
