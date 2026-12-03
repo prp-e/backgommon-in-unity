@@ -100,3 +100,4 @@ public sealed class BackgammonGame : MonoBehaviour
     void EndTurn()
     {
         rolled = false;
+        player = 1 - player;
