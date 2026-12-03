@@ -220,3 +220,4 @@ public sealed class BackgammonGame : MonoBehaviour
     {
         var style = new GUIStyle(basis) { fontSize = size, alignment = align };
         style.normal.textColor = color;
+        return style;
