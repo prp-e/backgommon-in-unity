@@ -71,3 +71,4 @@ public sealed class BackgammonGame : MonoBehaviour
 
     IEnumerator Roll()
     {
+        busy = true;
