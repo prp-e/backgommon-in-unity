@@ -155,3 +155,4 @@ public sealed class BackgammonRules
         if (BorneOff[loser] > 0)
             return 1;
         if (OnBar[loser] > 0)
+            return 3;
