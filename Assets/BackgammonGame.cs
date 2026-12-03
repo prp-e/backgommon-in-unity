@@ -409,7 +409,7 @@ public sealed class BackgammonGame : MonoBehaviour
 
         if (!busy && !rolled)
         {
-            if (GUI.Button(new Rect(42, 658, 175, 40), "Roll dice", button))
+            if (Control(42, "Roll dice", true))
                 StartCoroutine(Roll());
             if (!opening && cube < 64 && (owner < 0 || owner == player) &&
                 GUI.Button(new Rect(226, 658, 175, 40), "Offer double", button))
