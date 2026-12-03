@@ -201,3 +201,4 @@ public sealed class BackgammonGame : MonoBehaviour
             return;
         Matrix4x4 before = GUI.matrix;
         if (busy)
+            GUIUtility.RotateAroundPivot(Mathf.Sin(Time.unscaledTime * 28) * 28, center);
