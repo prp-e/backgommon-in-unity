@@ -491,7 +491,7 @@ public sealed class BackgammonGame : MonoBehaviour
             return;
         }
 
-        if (!busy && !rolled)
+        if (!busy && !rolled && !ComputerTurn)
         {
             if (Control(42, "Roll dice", true))
                 StartCoroutine(Roll());
