@@ -10,3 +10,4 @@ public static class BackgammonProject
     public static void CreateScene()
     {
         var scene = EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
+        EditorSceneManager.SaveScene(scene, ScenePath);
