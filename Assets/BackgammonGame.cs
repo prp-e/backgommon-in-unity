@@ -232,7 +232,6 @@ public sealed class BackgammonGame : MonoBehaviour
             if (move.From != selected || move.To != point)
                 continue;
             PlayMove(move);
-            dice.Remove(move.Die);
             RefreshMoves();
             if (board.BorneOff[player] == 15)
             {
