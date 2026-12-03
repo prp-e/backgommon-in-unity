@@ -160,3 +160,4 @@ public sealed class BackgammonGame : MonoBehaviour
     }
 
     Vector2 Slot(int point, int side, int index)
+    {
