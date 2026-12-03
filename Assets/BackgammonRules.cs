@@ -57,3 +57,4 @@ public sealed class BackgammonRules
         for (int relative = 23; relative >= 0; relative--)
         {
             int source = Point(player, relative);
+            if (Points[source] * sign <= 0)
