@@ -134,3 +134,4 @@ public sealed class BackgammonRules
         for (int i = 0; i < dice.Count; i++)
         {
             if (!seen.Add(dice[i]))
+                continue;
