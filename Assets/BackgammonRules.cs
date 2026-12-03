@@ -80,3 +80,4 @@ public sealed class BackgammonRules
             OnBar[player]--;
         else
             Points[move.From] -= sign;
+        if (move.To == Off)
