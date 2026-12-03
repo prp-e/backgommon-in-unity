@@ -38,3 +38,4 @@ public sealed class BackgammonRules
         other.OnBar.CopyTo(OnBar, 0);
         other.BorneOff.CopyTo(BorneOff, 0);
     }
+
