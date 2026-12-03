@@ -226,3 +226,4 @@ public sealed class BackgammonGame : MonoBehaviour
     void OnGUI()
     {
         if (title == null)
+        {
