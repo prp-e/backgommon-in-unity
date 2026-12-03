@@ -499,6 +499,7 @@ public sealed class BackgammonGame : MonoBehaviour
                 Control(219, solo ? "Two players" : "Vs computer"))
                 solo = !solo;
             if (CanDouble && Control(219, "Offer double"))
+                OfferDouble();
         }
 
         if (rolled && moveTimeLeft <= 0)
