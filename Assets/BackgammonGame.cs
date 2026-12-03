@@ -241,3 +241,4 @@ public sealed class BackgammonGame : MonoBehaviour
         GUI.Label(new Rect(42, 18, 475, 53), "Backgammon", title);
         GUI.Label(new Rect(613, 24, 305, 46), $"Ivory {score[0]}     ·     Mahogany {score[1]}", label);
         string status = winner >= 0 ? result : offer ? Name(1 - player) + ", accept the double?" :
+            opening ? (faces[0] > 0 && !busy ? "Opening tie. Roll again." : "Opening roll · one die per side") :
