@@ -318,3 +318,4 @@ public sealed class BackgammonGame : MonoBehaviour
                 if (!source && !target)
                     continue;
                 Rect rect = point < 24 ? PointRect(point) : point == 24 ?
+                    new Rect(413, 321, 52, 134) : new Rect(847, player == 0 ? 397 : 154, 71, 204);
