@@ -132,3 +132,4 @@ public sealed class BackgammonGame : MonoBehaviour
             moving = player;
             hiddenPoint = point;
             travelFrom = Slot(move.From, player, Count(move.From, player) - 1);
+            hit = point < 24 && Count(point, 1 - player) == 1;
