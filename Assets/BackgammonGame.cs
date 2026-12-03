@@ -239,6 +239,7 @@ public sealed class BackgammonGame : MonoBehaviour
 
     void PlayMove(BackgammonRules.Move move)
     {
+        moving = player;
     Rect PointRect(int point)
     {
         bool top = point >= 12;
