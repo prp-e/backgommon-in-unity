@@ -92,3 +92,4 @@ public sealed class BackgammonRules
             Points[move.To] = 0;
         }
         Points[move.To] += sign;
+    }
