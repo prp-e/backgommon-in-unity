@@ -96,3 +96,4 @@ public sealed class BackgammonRules
 
     public List<Move> LegalMoves(int player, List<int> dice)
     {
+        var best = new List<Move>();
