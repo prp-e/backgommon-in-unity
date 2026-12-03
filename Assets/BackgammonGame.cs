@@ -323,3 +323,4 @@ public sealed class BackgammonGame : MonoBehaviour
                 if (GUI.Button(rect, GUIContent.none, GUIStyle.none))
                     SelectPoint(point);
             }
+        }
