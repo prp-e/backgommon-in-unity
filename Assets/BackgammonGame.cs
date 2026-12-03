@@ -371,7 +371,7 @@ public sealed class BackgammonGame : MonoBehaviour
         MarkSelection(BackgammonRules.Bar, canMove);
 
         if (faces[0] > 0)
-        Die(new Vector2(198, 380), faces[1]);
+        {
         if (moveTimeLeft > 0)
         {
             float t = Mathf.SmoothStep(0, 1, 1 - moveTimeLeft);
