@@ -486,7 +486,6 @@ public sealed class BackgammonGame : MonoBehaviour
         {
             if (Control(42, "Accept double", true))
                 AcceptDouble();
-                cube *= 2;
                 owner = 1 - player;
                 offer = false;
             }
