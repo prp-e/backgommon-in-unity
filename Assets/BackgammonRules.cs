@@ -91,3 +91,4 @@ public sealed class BackgammonRules
             OnBar[1 - player]++;
             Points[move.To] = 0;
         }
+        Points[move.To] += sign;
