@@ -149,6 +149,7 @@ public sealed class BackgammonGame : MonoBehaviour
     void AcceptDouble()
     {
         cube *= 2;
+        owner = 1 - player;
 
     IEnumerator Roll()
     {
