@@ -7,3 +7,4 @@ public static class BackgammonProject
     public const string ScenePath = "Assets/Backgammon.unity";
 
     [MenuItem("Backgammon/Create playable scene")]
+    public static void CreateScene()
