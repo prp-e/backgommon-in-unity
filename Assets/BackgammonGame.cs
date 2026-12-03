@@ -25,3 +25,4 @@ public sealed class BackgammonGame : MonoBehaviour
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
     static void Boot()
     {
+        if (FindFirstObjectByType<BackgammonGame>() == null)
