@@ -418,7 +418,7 @@ public sealed class BackgammonGame : MonoBehaviour
 
         if (rolled && moveTimeLeft <= 0)
         {
-            if (legal.Count == 0 && GUI.Button(new Rect(42, 658, 175, 40), "End turn", button))
+            if (legal.Count == 0 && Control(42, "End turn", true))
                 EndTurn();
             for (int point = 0; point < 26; point++)
             {
