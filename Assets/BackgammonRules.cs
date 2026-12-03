@@ -119,3 +119,4 @@ public sealed class BackgammonRules
                     maxUsed = used;
                 }
                 best.Add(move);
+            }
