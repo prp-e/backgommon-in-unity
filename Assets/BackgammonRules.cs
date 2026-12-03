@@ -12,3 +12,4 @@ public sealed class BackgammonRules
     {
         public readonly int From, To, Die;
 
+        public Move(int from, int to, int die)
