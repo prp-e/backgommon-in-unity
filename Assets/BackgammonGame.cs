@@ -183,6 +183,7 @@ public sealed class BackgammonGame : MonoBehaviour
             opening = false;
             openingTurn = true;
         }
+        computerAt = Time.unscaledTime + (openingTurn ? 1.65f : .45f);
         rolled = true;
         dice.AddRange(faces);
         if (faces[0] == faces[1])
