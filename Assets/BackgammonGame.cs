@@ -223,3 +223,4 @@ public sealed class BackgammonGame : MonoBehaviour
         return style;
     }
 
+    void OnGUI()
