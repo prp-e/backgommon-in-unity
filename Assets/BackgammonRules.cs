@@ -77,3 +77,4 @@ public sealed class BackgammonRules
     {
         int sign = Sign(player);
         if (move.From == Bar)
+            OnBar[player]--;
