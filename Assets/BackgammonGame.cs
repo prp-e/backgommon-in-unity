@@ -72,6 +72,7 @@ public sealed class BackgammonGame : MonoBehaviour
             if (outline)
                 alpha *= Mathf.Clamp01(radius - 28.5f);
             texture.SetPixel(x, y, new Color(1, 1, 1, alpha));
+        }
     void Update()
     {
         moveTimeLeft = Mathf.MoveTowards(moveTimeLeft, 0, Time.unscaledDeltaTime / .32f);
