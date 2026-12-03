@@ -80,3 +80,4 @@ public sealed class BackgammonGame : MonoBehaviour
         }
         busy = false;
         if (opening && faces[0] == faces[1])
+            yield break;
