@@ -206,6 +206,7 @@ public sealed class BackgammonGame : MonoBehaviour
 
     void Checker(Vector2 center, int side, float size = 43)
     {
+        Fill(new Rect(center.x - size / 2 + 1, center.y - size / 2 + 3, size, size),
         var rect = new Rect(center.x - size / 2, center.y - size / 2, size, size);
         if (checkerArt != null)
             GUI.DrawTextureWithTexCoords(rect, checkerArt, new Rect(side * .5f, 0, .5f, 1));
