@@ -13,3 +13,4 @@ Ivory moves toward point 1 and Mahogany moves toward point 24. Hit checkers must
 ## Build for Windows
 
 Open **File > Build Profiles**, choose Windows, and build. The Backgammon scene is already listed in the build settings.
+
