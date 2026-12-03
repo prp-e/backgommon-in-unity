@@ -112,6 +112,7 @@ public sealed class BackgammonGame : MonoBehaviour
         opening = true;
         rolled = offer = openingTurn = false;
     }
+    }
 
     string Name(int side) => side == 0 ? "Ivory" : "Mahogany";
 
