@@ -9,3 +9,4 @@ public sealed class BackgammonGame : MonoBehaviour
     List<BackgammonRules.Move> legal = new List<BackgammonRules.Move>();
     readonly int[] score = new int[2];
     readonly int[] faces = new int[2];
+    Texture2D boardArt, checkerArt, dieArt, triangles;
