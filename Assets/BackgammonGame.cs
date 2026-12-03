@@ -267,3 +267,4 @@ public sealed class BackgammonGame : MonoBehaviour
             Stack(BackgammonRules.Off, side);
         }
 
+        Die(new Vector2(136, 380), faces[0]);
