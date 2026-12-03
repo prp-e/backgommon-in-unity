@@ -278,6 +278,7 @@ public sealed class BackgammonGame : MonoBehaviour
     void MarkSelection(int point, bool canMove)
     {
         int count = Count(point, player);
+        if (!canMove || count == 0 || !legal.Exists(move => move.From == point))
     void OnGUI()
     {
         if (title == null)
