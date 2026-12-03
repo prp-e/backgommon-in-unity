@@ -88,3 +88,4 @@ public sealed class BackgammonGame : MonoBehaviour
         dice.AddRange(faces);
         if (faces[0] == faces[1])
             dice.AddRange(faces);
+        RefreshMoves();
