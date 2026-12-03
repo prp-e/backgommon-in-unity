@@ -317,3 +317,4 @@ public sealed class BackgammonGame : MonoBehaviour
                 bool target = legal.Exists(move => move.From == selected && move.To == index);
                 if (!source && !target)
                     continue;
+                Rect rect = point < 24 ? PointRect(point) : point == 24 ?
