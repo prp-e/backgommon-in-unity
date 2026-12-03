@@ -103,3 +103,4 @@ public sealed class BackgammonRules
         {
             int die = dice[i];
             if (!seen.Add(die))
+                continue;
