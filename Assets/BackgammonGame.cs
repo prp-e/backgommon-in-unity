@@ -226,6 +226,7 @@ public sealed class BackgammonGame : MonoBehaviour
         if (value == 0)
             return;
         Matrix4x4 before = GUI.matrix;
+        float phase = Time.unscaledTime * 27 + position.x * .09f;
         if (busy)
             GUIUtility.RotateAroundPivot(Mathf.Sin(Time.unscaledTime * 28) * 28, center);
         Fill(new Rect(center.x - 26, center.y - 26, 52, 52), dieArt == null ? ivory : Color.white, dieArt);
