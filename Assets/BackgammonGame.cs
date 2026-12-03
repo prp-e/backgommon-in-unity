@@ -232,7 +232,6 @@ public sealed class BackgammonGame : MonoBehaviour
             if (move.From != selected || move.To != point)
                 continue;
             PlayMove(move);
-                int multiplier = board.WinMultiplier(player);
                 Finish(player, cube * multiplier, multiplier == 3 ? "Backgammon" : multiplier == 2 ? "Gammon" : "Single");
             }
             return;
