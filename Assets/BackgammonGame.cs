@@ -174,7 +174,6 @@ public sealed class BackgammonGame : MonoBehaviour
             yield return new WaitForSecondsRealtime(.035f + i * .006f);
         }
         busy = false;
-        if (opening && faces[0] == faces[1])
             yield break;
         if (opening)
             player = faces[0] > faces[1] ? 0 : 1;
