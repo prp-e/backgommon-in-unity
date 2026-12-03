@@ -373,6 +373,7 @@ public sealed class BackgammonGame : MonoBehaviour
         if (faces[0] > 0)
         {
             bool firstUsed = rolled && !dice.Contains(faces[0]);
+            bool secondUsed = rolled && !dice.Contains(faces[1]);
         if (moveTimeLeft > 0)
         {
             float t = Mathf.SmoothStep(0, 1, 1 - moveTimeLeft);
