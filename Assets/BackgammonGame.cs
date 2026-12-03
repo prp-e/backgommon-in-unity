@@ -114,6 +114,7 @@ public sealed class BackgammonGame : MonoBehaviour
     }
 
     string Name(int side) => solo ? (side == 0 ? "You" : "Computer") : (side == 0 ? "Ivory" : "Mahogany");
+
     }
 
     string Name(int side) => side == 0 ? "Ivory" : "Mahogany";
