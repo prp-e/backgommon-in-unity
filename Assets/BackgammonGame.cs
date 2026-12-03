@@ -10,3 +10,4 @@ public sealed class BackgammonGame : MonoBehaviour
     readonly int[] score = new int[2];
     readonly int[] faces = new int[2];
     Texture2D boardArt, checkerArt, dieArt, triangles;
+    GUIStyle title, label, button, small;
