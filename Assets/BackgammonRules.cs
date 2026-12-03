@@ -86,3 +86,4 @@ public sealed class BackgammonRules
             return;
         }
 
+        if (Points[move.To] == -sign)
