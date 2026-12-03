@@ -72,3 +72,4 @@ public sealed class BackgammonRules
                 yield return new Move(source, Off, die);
         }
     }
+
