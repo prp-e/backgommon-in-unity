@@ -312,3 +312,4 @@ public sealed class BackgammonGame : MonoBehaviour
                 EndTurn();
             for (int point = 0; point < 26; point++)
             {
+                int index = point;
