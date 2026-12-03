@@ -76,3 +76,4 @@ public sealed class BackgammonRules
     public void Apply(int player, Move move)
     {
         int sign = Sign(player);
+        if (move.From == Bar)
