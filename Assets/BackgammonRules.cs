@@ -43,3 +43,4 @@ public sealed class BackgammonRules
     public static int Point(int player, int relative) => player == 0 ? relative : 23 - relative;
 
     IEnumerable<Move> Steps(int player, int die)
+    {
