@@ -69,3 +69,4 @@ public sealed class BackgammonRules
                     yield return new Move(source, target, die);
             }
             else if (highest < 6 && (destination == -1 || relative == highest))
+                yield return new Move(source, Off, die);
