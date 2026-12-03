@@ -352,6 +352,7 @@ public sealed class BackgammonGame : MonoBehaviour
                 var marker = new Vector2(rect.center.x, point >= 12 ? rect.yMax - 23 : rect.y + 23);
                 Fill(new Rect(marker.x - 6, marker.y - 6, 12, 12), ivory, circle);
             }
+            GUI.Label(new Rect(rect.x, point >= 12 ? 130 : 617, rect.width, 22), (point + 1).ToString(), small);
             Stack(point, 0);
             Stack(point, 1);
         }
