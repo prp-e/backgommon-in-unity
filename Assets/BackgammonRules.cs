@@ -122,3 +122,4 @@ public sealed class BackgammonRules
             }
         }
         if (maxUsed == 1 && dice.Count == 2 && dice[0] != dice[1] &&
+            best.Exists(move => move.Die == System.Math.Max(dice[0], dice[1])))
