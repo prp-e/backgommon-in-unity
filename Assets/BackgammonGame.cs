@@ -270,3 +270,4 @@ public sealed class BackgammonGame : MonoBehaviour
         Die(new Vector2(136, 380), faces[0]);
         Die(new Vector2(198, 380), faces[1]);
         if (animation > 0)
+        {
