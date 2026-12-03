@@ -45,3 +45,4 @@ public sealed class BackgammonRules
     IEnumerable<Move> Steps(int player, int die)
     {
         int sign = Sign(player);
+        if (OnBar[player] > 0)
