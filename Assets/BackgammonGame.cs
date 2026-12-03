@@ -276,3 +276,4 @@ public sealed class BackgammonGame : MonoBehaviour
             Checker(Vector2.Lerp(travelFrom, travelTo, t) - lift, moving);
             if (hit)
                 Checker(Vector2.Lerp(hitFrom, hitTo, t) - lift, 1 - moving);
+        }
