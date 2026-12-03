@@ -47,3 +47,4 @@ public sealed class BackgammonGame : MonoBehaviour
             for (int x = 0; x < 64; x++)
                 triangles.SetPixel(x, y, new Color(1, 1, 1, Mathf.Clamp01(halfWidth - Mathf.Abs(x - 31.5f) + .5f)));
         }
+        triangles.Apply();
