@@ -103,3 +103,4 @@ public sealed class BackgammonGame : MonoBehaviour
         player = 1 - player;
         dice.Clear();
         legal.Clear();
+        selected = -1;
