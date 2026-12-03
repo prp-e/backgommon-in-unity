@@ -260,3 +260,4 @@ public sealed class BackgammonGame : MonoBehaviour
 
         for (int side = 0; side < 2; side++)
         {
+            Stack(BackgammonRules.Bar, side);
