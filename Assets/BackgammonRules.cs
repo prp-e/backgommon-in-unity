@@ -64,3 +64,4 @@ public sealed class BackgammonRules
             int destination = relative - die;
             if (destination >= 0)
             {
+                int target = Point(player, destination);
