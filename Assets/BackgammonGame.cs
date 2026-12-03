@@ -66,6 +66,7 @@ public sealed class BackgammonGame : MonoBehaviour
         texture.wrapMode = TextureWrapMode.Clamp;
         for (int y = 0; y < size; y++)
         for (int x = 0; x < size; x++)
+        {
     void Update()
     {
         moveTimeLeft = Mathf.MoveTowards(moveTimeLeft, 0, Time.unscaledDeltaTime / .32f);
