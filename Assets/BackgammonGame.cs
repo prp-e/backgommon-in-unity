@@ -13,3 +13,4 @@ public sealed class BackgammonGame : MonoBehaviour
     GUIStyle title, label, button, small;
     int player, selected = -1, winner = -1, cube = 1, owner = -1;
     bool opening = true, rolled, busy, offer;
+    string result;
