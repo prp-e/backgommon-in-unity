@@ -237,6 +237,7 @@ public sealed class BackgammonGame : MonoBehaviour
         selected = legal.Exists(move => move.From == point) ? point : -1;
     }
 
+    void PlayMove(BackgammonRules.Move move)
     Rect PointRect(int point)
     {
         bool top = point >= 12;
