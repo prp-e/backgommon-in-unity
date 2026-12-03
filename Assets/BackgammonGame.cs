@@ -153,3 +153,4 @@ public sealed class BackgammonGame : MonoBehaviour
     }
 
     Rect PointRect(int point)
+    {
