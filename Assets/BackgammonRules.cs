@@ -104,3 +104,4 @@ public sealed class BackgammonRules
             int die = dice[i];
             if (!seen.Add(die))
                 continue;
+            var remaining = new List<int>(dice);
