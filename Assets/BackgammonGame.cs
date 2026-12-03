@@ -14,3 +14,4 @@ public sealed class BackgammonGame : MonoBehaviour
     int player, selected = -1, winner = -1, cube = 1, owner = -1;
     bool opening = true, rolled, busy, offer;
     string result;
+    Color ivory = new Color32(246, 232, 199, 255);
