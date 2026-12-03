@@ -117,6 +117,7 @@ public sealed class BackgammonGame : MonoBehaviour
 
     int PipCount(int side)
     {
+        int total = board.OnBar[side] * 25;
     }
 
     string Name(int side) => side == 0 ? "Ivory" : "Mahogany";
