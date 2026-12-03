@@ -265,6 +265,7 @@ public sealed class BackgammonGame : MonoBehaviour
         GUI.Label(new Rect(bounds.x + 43, bounds.y, bounds.width - 74, bounds.height), Name(side), caption);
         GUI.Label(new Rect(bounds.xMax - 38, bounds.y, 31, bounds.height), score[side].ToString(), center);
     }
+
     void OnGUI()
     {
         if (title == null)
