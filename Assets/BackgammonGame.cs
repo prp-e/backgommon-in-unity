@@ -244,7 +244,7 @@ public sealed class BackgammonGame : MonoBehaviour
                 x == -y && x != 0 && value >= 4 ||
                 y == 0 && x != 0 && value == 6;
             if (pip)
-                Fill(new Rect(center.x + x * 11 - 3, center.y + y * 11 - 3, 6, 6), ink);
+                Fill(new Rect(center.x + x * 10 - 3, center.y + y * 10 - 3, 6, 6), new Color(ink.r, ink.g, ink.b, shade.a), circle);
         }
         GUI.matrix = before;
     }
