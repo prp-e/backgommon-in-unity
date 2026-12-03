@@ -232,7 +232,6 @@ public sealed class BackgammonGame : MonoBehaviour
             if (move.From != selected || move.To != point)
                 continue;
             PlayMove(move);
-            board.Apply(player, move);
             travelTo = Slot(point, player, Count(point, player) - 1);
             if (hit)
                 hitTo = Slot(BackgammonRules.Bar, 1 - player, Count(BackgammonRules.Bar, 1 - player) - 1);
