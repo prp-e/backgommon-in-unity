@@ -159,3 +159,4 @@ public sealed class BackgammonGame : MonoBehaviour
         return new Rect(119 + column * 49 + (column >= 6 ? 52 : 0), top ? 161 : 396, 48, 206);
     }
 
+    Vector2 Slot(int point, int side, int index)
