@@ -486,7 +486,6 @@ public sealed class BackgammonGame : MonoBehaviour
         {
             if (Control(42, "Accept double", true))
                 AcceptDouble();
-                offer = false;
             }
             if (Control(219, "Concede game"))
                 Finish(player, cube, "Double declined");
