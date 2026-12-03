@@ -96,6 +96,7 @@ public sealed class BackgammonGame : MonoBehaviour
                 StartCoroutine(Roll());
         }
         else if (legal.Count == 0)
+            EndTurn();
     }
 
     void ResetGame()
