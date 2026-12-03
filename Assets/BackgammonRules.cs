@@ -102,3 +102,4 @@ public sealed class BackgammonRules
         for (int i = 0; i < dice.Count; i++)
         {
             int die = dice[i];
+            if (!seen.Add(die))
