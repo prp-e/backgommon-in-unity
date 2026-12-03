@@ -17,6 +17,7 @@ public sealed class BackgammonGame : MonoBehaviour
     bool solo = true, openingTurn;
     float computerAt;
     bool ComputerTurn => solo && !opening && player == Computer;
+    bool CanDouble => !opening && !rolled && !openingTurn && cube < 64 && (owner < 0 || owner == player);
     string result;
     Color ivory = new Color32(246, 232, 199, 255);
     Color gold = new Color32(218, 179, 105, 255);
