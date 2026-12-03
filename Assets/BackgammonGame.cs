@@ -131,6 +131,7 @@ public sealed class BackgammonGame : MonoBehaviour
         {
             int value = move.Die;
             if (move.To == BackgammonRules.Off)
+                value += 30;
 
     IEnumerator Roll()
     {
