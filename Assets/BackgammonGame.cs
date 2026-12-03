@@ -275,3 +275,4 @@ public sealed class BackgammonGame : MonoBehaviour
             Vector2 lift = Vector2.up * (Mathf.Sin(t * Mathf.PI) * 35);
             Checker(Vector2.Lerp(travelFrom, travelTo, t) - lift, moving);
             if (hit)
+                Checker(Vector2.Lerp(hitFrom, hitTo, t) - lift, 1 - moving);
