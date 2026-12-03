@@ -18,3 +18,4 @@ Open **File > Build Profiles**, choose Windows, and build. The Backgammon scene 
 
 The board, checkers, and die textures were created using built-in image generation. Unity draws the points and pips over the textures and animates the dice, moves, and hits.
 
+- Board: orthographic walnut frame and green felt, with a central hinge.
