@@ -289,6 +289,7 @@ public sealed class BackgammonGame : MonoBehaviour
             current ? gold : new Color(gold.r, gold.g, gold.b, .58f), ring);
     }
 
+    Rect Tray(int side) => new Rect(850, side == 0 ? 407 : 151, 64, 207);
     void OnGUI()
     {
         if (title == null)
