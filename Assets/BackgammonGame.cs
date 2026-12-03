@@ -237,3 +237,4 @@ public sealed class BackgammonGame : MonoBehaviour
         Fill(new Rect(0, 0, Screen.width, Screen.height), ink);
         float scale = Mathf.Min(Screen.width / 960f, Screen.height / 720f);
         GUI.matrix = Matrix4x4.TRS(new Vector3((Screen.width - 960 * scale) / 2, (Screen.height - 720 * scale) / 2, 0),
+            Quaternion.identity, new Vector3(scale, scale, 1));
