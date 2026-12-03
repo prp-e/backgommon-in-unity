@@ -310,3 +310,4 @@ public sealed class BackgammonGame : MonoBehaviour
         {
             if (legal.Count == 0 && GUI.Button(new Rect(42, 658, 175, 40), "End turn", button))
                 EndTurn();
+            for (int point = 0; point < 26; point++)
