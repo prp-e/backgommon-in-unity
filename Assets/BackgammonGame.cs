@@ -258,6 +258,7 @@ public sealed class BackgammonGame : MonoBehaviour
 
     void ScoreCard(Rect bounds, int side)
     {
+        bool active = !opening && (winner == side || (winner < 0 && player == side));
     void OnGUI()
     {
         if (title == null)
