@@ -176,3 +176,4 @@ public sealed class BackgammonGame : MonoBehaviour
         GUI.DrawTexture(rect, texture == null ? Texture2D.whiteTexture : texture);
         GUI.color = Color.white;
     }
+
