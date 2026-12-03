@@ -127,3 +127,4 @@ public sealed class BackgammonRules
         return best;
     }
 
+    int MaxMoves(int player, List<int> dice)
