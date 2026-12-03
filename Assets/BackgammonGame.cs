@@ -284,6 +284,7 @@ public sealed class BackgammonGame : MonoBehaviour
         Vector2 top = Slot(point, player, count - 1);
         float radius = current ? 24 : 21;
         if (current)
+            radius += Mathf.Sin(Time.unscaledTime * 5) * 1.5f;
     void OnGUI()
     {
         if (title == null)
