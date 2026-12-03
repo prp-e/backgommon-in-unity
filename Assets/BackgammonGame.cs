@@ -315,6 +315,7 @@ public sealed class BackgammonGame : MonoBehaviour
             button.fontStyle = FontStyle.Bold;
             button.hover.textColor = ivory;
             button.active.textColor = gold;
+            action = new GUIStyle(button);
         }
 
         Fill(new Rect(0, 0, Screen.width, Screen.height), ink);
