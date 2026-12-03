@@ -105,3 +105,4 @@ public sealed class BackgammonGame : MonoBehaviour
         legal.Clear();
         selected = -1;
         faces[0] = faces[1] = 0;
+    }
