@@ -276,6 +276,7 @@ public sealed class BackgammonGame : MonoBehaviour
     }
 
     void MarkSelection(int point, bool canMove)
+    {
     void OnGUI()
     {
         if (title == null)
