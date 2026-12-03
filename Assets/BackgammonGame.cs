@@ -45,6 +45,7 @@ public sealed class BackgammonGame : MonoBehaviour
         dieArt = Resources.Load<Texture2D>("Die");
         artworkReady = boardArt != null && checkerArt != null && dieArt != null;
         if (!artworkReady)
+            Debug.LogError("Backgammon requires the Board, Checkers, and Die textures under Assets/Resources.");
         triangles = new Texture2D(64, 128, TextureFormat.RGBA32, false);
         triangles.wrapMode = TextureWrapMode.Clamp;
         for (int y = 0; y < 128; y++)
