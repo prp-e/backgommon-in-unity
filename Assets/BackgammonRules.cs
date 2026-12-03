@@ -128,3 +128,4 @@ public sealed class BackgammonRules
     }
 
     int MaxMoves(int player, List<int> dice)
+    {
