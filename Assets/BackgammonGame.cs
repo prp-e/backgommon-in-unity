@@ -124,3 +124,4 @@ public sealed class BackgammonGame : MonoBehaviour
     }
 
     void SelectPoint(int point)
+    {
