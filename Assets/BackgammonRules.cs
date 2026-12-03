@@ -115,3 +115,4 @@ public sealed class BackgammonRules
                     continue;
                 if (used > maxUsed)
                 {
+                    best.Clear();
