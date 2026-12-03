@@ -462,7 +462,7 @@ public sealed class BackgammonGame : MonoBehaviour
             if (opening || openingTurn)
             {
                 GUI.Label(new Rect(205, 340, 84, 22), Name(0), small);
-                GUI.Label(new Rect(274, 345, 56, 14), Name(1), small);
+                GUI.Label(new Rect(260, 340, 84, 22), Name(1), small);
             }
             if (rolled && faces[0] == faces[1])
                 GUI.Label(new Rect(326, 365, 61, 32), $"×{dice.Count}", small);
