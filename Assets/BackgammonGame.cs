@@ -183,3 +183,4 @@ public sealed class BackgammonGame : MonoBehaviour
         if (checkerArt != null)
             GUI.DrawTextureWithTexCoords(rect, new Rect(side * .5f, 0, .5f, 1));
         else
+            Fill(rect, side == 0 ? ivory : new Color32(113, 56, 44, 255));
