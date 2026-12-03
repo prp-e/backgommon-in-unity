@@ -160,6 +160,7 @@ public sealed class BackgammonGame : MonoBehaviour
             offer = true;
         else if (PipCount(Computer) - PipCount(player) > 40 && PipCount(player) < 65)
             Finish(player, cube, "Double declined");
+        else
 
     IEnumerator Roll()
     {
