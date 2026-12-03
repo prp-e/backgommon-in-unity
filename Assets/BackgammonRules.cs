@@ -30,3 +30,4 @@ public sealed class BackgammonRules
             Points[23 - i] -= Points[i];
         Points[16] = -3;
         Points[18] = -5;
+    }
