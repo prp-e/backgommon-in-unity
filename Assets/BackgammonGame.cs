@@ -36,3 +36,4 @@ public sealed class BackgammonGame : MonoBehaviour
 
     void Awake()
     {
+        boardArt = Resources.Load<Texture2D>("Board");
