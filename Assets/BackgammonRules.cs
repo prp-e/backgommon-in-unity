@@ -25,3 +25,4 @@ public sealed class BackgammonRules
         Points[23] = 2;
         Points[12] = 5;
         Points[7] = 3;
+        Points[5] = 5;
