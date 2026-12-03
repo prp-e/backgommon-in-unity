@@ -287,3 +287,4 @@ public sealed class BackgammonGame : MonoBehaviour
         if (offer)
         {
             if (GUI.Button(new Rect(42, 658, 175, 40), "Accept double", button))
+            {
