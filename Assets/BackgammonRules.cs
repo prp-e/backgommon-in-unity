@@ -150,3 +150,4 @@ public sealed class BackgammonRules
     }
 
     public int WinMultiplier(int winner)
+    {
