@@ -74,3 +74,4 @@ public sealed class BackgammonGame : MonoBehaviour
         busy = true;
         for (int i = 0; i < 10; i++)
         {
+            faces[0] = Random.Range(1, 7);
