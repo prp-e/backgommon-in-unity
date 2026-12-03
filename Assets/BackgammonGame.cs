@@ -89,6 +89,7 @@ public sealed class BackgammonGame : MonoBehaviour
             return;
 
         if (!rolled)
+        {
     }
 
     void ResetGame()
