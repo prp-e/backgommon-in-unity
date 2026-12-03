@@ -46,3 +46,4 @@ public sealed class BackgammonRules
     {
         int sign = Sign(player);
         if (OnBar[player] > 0)
+        {
