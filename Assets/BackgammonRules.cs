@@ -28,3 +28,4 @@ public sealed class BackgammonRules
         Points[5] = 5;
         for (int i = 12; i < 24; i++)
             Points[23 - i] -= Points[i];
+        Points[16] = -3;
