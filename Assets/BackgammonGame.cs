@@ -249,3 +249,4 @@ public sealed class BackgammonGame : MonoBehaviour
         Fill(new Rect(413, 137, 52, 488), new Color32(55, 39, 31, 230));
         for (int point = 0; point < 24; point++)
         {
+            Rect rect = PointRect(point);
