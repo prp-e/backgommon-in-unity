@@ -209,7 +209,7 @@ public sealed class BackgammonGame : MonoBehaviour
         Fill(new Rect(center.x - size / 2 + 1, center.y - size / 2 + 3, size, size),
             new Color(0, 0, 0, .46f), circle);
         var rect = new Rect(center.x - size / 2, center.y - size / 2, size, size);
-        if (checkerArt != null)
+        GUI.DrawTextureWithTexCoords(rect, checkerArt, new Rect(side * .5f, 0, .5f, 1));
             GUI.DrawTextureWithTexCoords(rect, checkerArt, new Rect(side * .5f, 0, .5f, 1));
         else
             Fill(rect, side == 0 ? ivory : new Color32(113, 56, 44, 255));
