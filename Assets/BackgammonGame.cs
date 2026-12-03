@@ -189,3 +189,4 @@ public sealed class BackgammonGame : MonoBehaviour
     void Stack(int point, int side)
     {
         int count = Count(point, side);
+        bool inFlight = animation > 0 && ((point == hiddenPoint && side == moving) ||
