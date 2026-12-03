@@ -160,3 +160,4 @@ public sealed class BackgammonRules
             if (Points[Point(winner, i)] * Sign(loser) > 0)
                 return 3;
         return 2;
+    }
