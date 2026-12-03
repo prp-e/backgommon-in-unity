@@ -297,3 +297,4 @@ public sealed class BackgammonGame : MonoBehaviour
             return;
         }
 
+        if (!busy && !rolled)
