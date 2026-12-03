@@ -23,3 +23,4 @@ public sealed class BackgammonGame : MonoBehaviour
     bool hit;
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
+    static void Boot()
