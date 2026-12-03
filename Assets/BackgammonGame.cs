@@ -92,6 +92,7 @@ public sealed class BackgammonGame : MonoBehaviour
         {
             if (CanDouble && PipCount(0) - PipCount(Computer) >= 28 && PipCount(Computer) < 70)
                 offer = true;
+            else
     }
 
     void ResetGame()
