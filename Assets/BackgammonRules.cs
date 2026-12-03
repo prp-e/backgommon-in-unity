@@ -74,3 +74,4 @@ public sealed class BackgammonRules
     }
 
     public void Apply(int player, Move move)
+    {
