@@ -216,3 +216,4 @@ public sealed class BackgammonGame : MonoBehaviour
         GUI.matrix = before;
     }
 
+    GUIStyle Style(GUIStyle basis, int size, Color color, TextAnchor align)
