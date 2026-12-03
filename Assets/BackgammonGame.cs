@@ -233,6 +233,7 @@ public sealed class BackgammonGame : MonoBehaviour
             center.y -= Mathf.Abs(Mathf.Sin(phase)) * 12;
             GUIUtility.RotateAroundPivot(Mathf.Sin(phase) * 24, center);
         }
+        var shade = new Color(1, 1, 1, dim ? .35f : 1f);
         for (int y = -1; y <= 1; y++)
         for (int x = -1; x <= 1; x++)
         {
