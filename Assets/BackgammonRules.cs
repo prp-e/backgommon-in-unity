@@ -22,3 +22,4 @@ public sealed class BackgammonRules
 
     public BackgammonRules()
     {
+        Points[23] = 2;
