@@ -4,3 +4,4 @@ using UnityEngine.SceneManagement;
 
 public static class BackgammonProject
 {
+    public const string ScenePath = "Assets/Backgammon.unity";
