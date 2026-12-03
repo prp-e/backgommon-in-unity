@@ -159,6 +159,7 @@ public sealed class BackgammonGame : MonoBehaviour
         if (!solo)
             offer = true;
         else if (PipCount(Computer) - PipCount(player) > 40 && PipCount(player) < 65)
+            Finish(player, cube, "Double declined");
 
     IEnumerator Roll()
     {
