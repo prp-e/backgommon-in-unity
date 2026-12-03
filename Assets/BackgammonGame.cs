@@ -291,6 +291,7 @@ public sealed class BackgammonGame : MonoBehaviour
 
     Rect Tray(int side) => new Rect(850, side == 0 ? 407 : 151, 64, 207);
 
+    Rect BarSlot(int side) => new Rect(418, side == 0 ? 399 : 156, 42, 211);
     void OnGUI()
     {
         if (title == null)
