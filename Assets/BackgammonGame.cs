@@ -119,3 +119,4 @@ public sealed class BackgammonGame : MonoBehaviour
         if (point == BackgammonRules.Bar)
             return board.OnBar[side];
         if (point == BackgammonRules.Off)
+            return board.BorneOff[side];
