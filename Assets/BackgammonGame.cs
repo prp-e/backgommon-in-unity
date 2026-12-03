@@ -59,3 +59,4 @@ public sealed class BackgammonGame : MonoBehaviour
     {
         board = new BackgammonRules();
         dice.Clear();
+        legal.Clear();
