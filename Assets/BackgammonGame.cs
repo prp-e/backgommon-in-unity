@@ -128,3 +128,4 @@ public sealed class BackgammonGame : MonoBehaviour
         foreach (var move in legal)
         {
             if (move.From != selected || move.To != point)
+                continue;
