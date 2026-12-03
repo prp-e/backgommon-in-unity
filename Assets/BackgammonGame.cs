@@ -246,3 +246,4 @@ public sealed class BackgammonGame : MonoBehaviour
         GUI.Label(new Rect(43, 74, 650, 37), status, label);
         GUI.Label(new Rect(765, 75, 135, 32), $"Cube {cube} · {(owner < 0 ? "Center" : Name(owner))}", small);
         Fill(new Rect(42, 117, 793, 528), boardArt == null ? new Color32(47, 81, 64, 255) : Color.white, boardArt);
+        Fill(new Rect(413, 137, 52, 488), new Color32(55, 39, 31, 230));
