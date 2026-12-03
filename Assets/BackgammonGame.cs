@@ -313,3 +313,4 @@ public sealed class BackgammonGame : MonoBehaviour
             for (int point = 0; point < 26; point++)
             {
                 int index = point;
+                bool source = legal.Exists(move => move.From == index);
