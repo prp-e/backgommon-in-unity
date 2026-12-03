@@ -94,6 +94,7 @@ public sealed class BackgammonGame : MonoBehaviour
                 offer = true;
             else
                 StartCoroutine(Roll());
+        }
     }
 
     void ResetGame()
