@@ -5,3 +5,4 @@ public sealed class BackgammonRules
     public const int Bar = 24;
     public const int Off = 25;
     public readonly int[] Points = new int[24];
+    public readonly int[] OnBar = new int[2];
