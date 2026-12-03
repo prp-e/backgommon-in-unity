@@ -122,3 +122,4 @@ public sealed class BackgammonGame : MonoBehaviour
             return board.BorneOff[side];
         return Mathf.Max(0, board.Points[point] * BackgammonRules.Sign(side));
     }
+
