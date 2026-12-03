@@ -232,3 +232,4 @@ public sealed class BackgammonGame : MonoBehaviour
             label = Style(GUI.skin.label, 17, ivory, TextAnchor.MiddleLeft);
             small = Style(GUI.skin.label, 13, gold, TextAnchor.MiddleCenter);
             button = Style(GUI.skin.button, 16, ivory, TextAnchor.MiddleCenter);
+        }
