@@ -99,3 +99,4 @@ public sealed class BackgammonRules
         var best = new List<Move>();
         int maxUsed = 0;
         var seen = new HashSet<int>();
+        for (int i = 0; i < dice.Count; i++)
