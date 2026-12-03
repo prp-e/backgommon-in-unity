@@ -344,7 +344,7 @@ public sealed class BackgammonGame : MonoBehaviour
         {
             Rect rect = PointRect(point);
             DrawPoint(rect, point, point % 2 == 0 ? new Color32(212, 171, 108, 222) : new Color32(115, 55, 43, 235));
-            GUI.DrawTextureWithTexCoords(rect, triangles, new Rect(0, point >= 12 ? 0 : 1, 1, point >= 12 ? 1 : -1));
+            int index = point;
             GUI.color = Color.white;
             GUI.Label(new Rect(rect.x, point >= 12 ? 132 : 608, rect.width, 22), (point + 1).ToString(), small);
             Stack(point, 0);
