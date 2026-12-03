@@ -281,6 +281,7 @@ public sealed class BackgammonGame : MonoBehaviour
         if (!canMove || count == 0 || !legal.Exists(move => move.From == point))
             return;
         bool current = selected == point;
+        Vector2 top = Slot(point, player, count - 1);
     void OnGUI()
     {
         if (title == null)
