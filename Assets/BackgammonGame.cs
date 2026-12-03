@@ -4,3 +4,4 @@ using UnityEngine;
 
 public sealed class BackgammonGame : MonoBehaviour
 {
+    BackgammonRules board = new BackgammonRules();
