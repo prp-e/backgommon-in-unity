@@ -156,3 +156,4 @@ public sealed class BackgammonRules
             return 1;
         if (OnBar[loser] > 0)
             return 3;
+        for (int i = 0; i < 6; i++)
