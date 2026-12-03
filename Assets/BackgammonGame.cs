@@ -32,3 +32,4 @@ public sealed class BackgammonGame : MonoBehaviour
             var cameraObject = new GameObject("Main Camera") { tag = "MainCamera" };
             cameraObject.AddComponent<Camera>().clearFlags = CameraClearFlags.SolidColor;
         }
+    }
