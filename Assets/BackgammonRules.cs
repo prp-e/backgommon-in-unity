@@ -82,3 +82,4 @@ public sealed class BackgammonRules
             Points[move.From] -= sign;
         if (move.To == Off)
         {
+            BorneOff[player]++;
