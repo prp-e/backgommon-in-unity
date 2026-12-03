@@ -150,3 +150,4 @@ public sealed class BackgammonGame : MonoBehaviour
             return;
         }
         selected = legal.Exists(move => move.From == point) ? point : -1;
+    }
