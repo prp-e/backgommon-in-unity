@@ -61,3 +61,4 @@ public sealed class BackgammonGame : MonoBehaviour
         dice.Clear();
         legal.Clear();
         faces[0] = faces[1] = 0;
+        selected = winner = owner = -1;
