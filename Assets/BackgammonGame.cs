@@ -308,3 +308,4 @@ public sealed class BackgammonGame : MonoBehaviour
 
         if (rolled && animation <= 0)
         {
+            if (legal.Count == 0 && GUI.Button(new Rect(42, 658, 175, 40), "End turn", button))
