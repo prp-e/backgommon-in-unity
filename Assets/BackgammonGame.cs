@@ -157,6 +157,7 @@ public sealed class BackgammonGame : MonoBehaviour
     void OfferDouble()
     {
         if (!solo)
+            offer = true;
 
     IEnumerator Roll()
     {
