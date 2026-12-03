@@ -65,3 +65,4 @@ public sealed class BackgammonRules
             if (destination >= 0)
             {
                 int target = Point(player, destination);
+                if (Points[target] * sign >= -1)
