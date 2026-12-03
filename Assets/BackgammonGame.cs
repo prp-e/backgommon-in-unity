@@ -396,7 +396,7 @@ public sealed class BackgammonGame : MonoBehaviour
         }
         if (offer)
         {
-            if (GUI.Button(new Rect(42, 658, 175, 40), "Accept double", button))
+            if (Control(42, "Accept double", true))
             {
                 cube *= 2;
                 owner = 1 - player;
