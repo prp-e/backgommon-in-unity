@@ -250,6 +250,7 @@ public sealed class BackgammonGame : MonoBehaviour
         if (hit)
             hitTo = Slot(BackgammonRules.Bar, 1 - player, Count(BackgammonRules.Bar, 1 - player) - 1);
         moveTimeLeft = 1;
+        computerAt = Time.unscaledTime + .65f;
     Rect PointRect(int point)
     {
         bool top = point >= 12;
