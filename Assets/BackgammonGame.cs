@@ -83,3 +83,4 @@ public sealed class BackgammonGame : MonoBehaviour
             yield break;
         if (opening)
             player = faces[0] > faces[1] ? 0 : 1;
+        opening = false;
