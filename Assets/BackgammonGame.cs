@@ -29,3 +29,4 @@ public sealed class BackgammonGame : MonoBehaviour
             new GameObject("Backgammon").AddComponent<BackgammonGame>();
         if (Camera.main == null)
         {
+            var cameraObject = new GameObject("Main Camera") { tag = "MainCamera" };
