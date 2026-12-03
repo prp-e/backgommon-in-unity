@@ -59,3 +59,4 @@ public sealed class BackgammonRules
             int source = Point(player, relative);
             if (Points[source] * sign <= 0)
                 continue;
+            if (highest < 0)
