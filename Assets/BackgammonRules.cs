@@ -88,3 +88,4 @@ public sealed class BackgammonRules
 
         if (Points[move.To] == -sign)
         {
+            OnBar[1 - player]++;
