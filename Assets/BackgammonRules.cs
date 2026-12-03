@@ -63,3 +63,4 @@ public sealed class BackgammonRules
                 highest = relative;
             int destination = relative - die;
             if (destination >= 0)
+            {
