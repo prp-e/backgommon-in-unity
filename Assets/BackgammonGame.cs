@@ -187,3 +187,4 @@ public sealed class BackgammonGame : MonoBehaviour
     }
 
     void Stack(int point, int side)
+    {
