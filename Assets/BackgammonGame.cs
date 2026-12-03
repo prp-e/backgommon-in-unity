@@ -164,3 +164,4 @@ public sealed class BackgammonGame : MonoBehaviour
         if (point == BackgammonRules.Off)
             return new Vector2(882, side == 0 ? 574 - index * 10 : 187 + index * 10);
         if (point == BackgammonRules.Bar)
+            return new Vector2(439, side == 0 ? 421 + index * 14 : 341 - index * 14);
