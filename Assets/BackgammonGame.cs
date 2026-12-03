@@ -390,7 +390,7 @@ public sealed class BackgammonGame : MonoBehaviour
 
         if (winner >= 0)
         {
-            if (GUI.Button(new Rect(42, 658, 175, 40), "Next game", button))
+            if (Control(42, "Next game", true))
                 ResetGame();
             return;
         }
