@@ -181,6 +181,7 @@ public sealed class BackgammonGame : MonoBehaviour
                 yield break;
             player = starter;
             opening = false;
+            openingTurn = true;
         rolled = true;
         dice.AddRange(faces);
         if (faces[0] == faces[1])
