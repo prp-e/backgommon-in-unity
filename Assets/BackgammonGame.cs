@@ -27,3 +27,4 @@ public sealed class BackgammonGame : MonoBehaviour
     {
         if (FindFirstObjectByType<BackgammonGame>() == null)
             new GameObject("Backgammon").AddComponent<BackgammonGame>();
+        if (Camera.main == null)
