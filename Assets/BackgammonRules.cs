@@ -39,3 +39,4 @@ public sealed class BackgammonRules
         other.BorneOff.CopyTo(BorneOff, 0);
     }
 
+    public static int Sign(int player) => player == 0 ? 1 : -1;
