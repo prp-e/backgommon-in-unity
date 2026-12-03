@@ -255,3 +255,4 @@ public sealed class BackgammonGame : MonoBehaviour
             GUI.color = Color.white;
             GUI.Label(new Rect(rect.x, point >= 12 ? 132 : 608, rect.width, 22), (point + 1).ToString(), small);
             Stack(point, 0);
+            Stack(point, 1);
