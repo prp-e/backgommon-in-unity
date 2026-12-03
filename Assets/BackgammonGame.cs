@@ -43,3 +43,4 @@ public sealed class BackgammonGame : MonoBehaviour
         triangles.wrapMode = TextureWrapMode.Clamp;
         for (int y = 0; y < 128; y++)
         {
+            float halfWidth = 31.5f * y / 127f;
