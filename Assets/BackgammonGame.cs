@@ -98,6 +98,7 @@ public sealed class BackgammonGame : MonoBehaviour
         else if (legal.Count == 0)
             EndTurn();
         else
+            PlayMove(ChooseComputerMove());
     }
 
     void ResetGame()
