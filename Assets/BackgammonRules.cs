@@ -16,3 +16,4 @@ public sealed class BackgammonRules
         {
             From = from;
             To = to;
+            Die = die;
