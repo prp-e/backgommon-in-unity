@@ -130,6 +130,7 @@ public sealed class BackgammonGame : MonoBehaviour
         foreach (var move in legal)
         {
             int value = move.Die;
+            if (move.To == BackgammonRules.Off)
 
     IEnumerator Roll()
     {
