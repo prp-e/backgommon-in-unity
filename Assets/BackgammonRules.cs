@@ -133,3 +133,4 @@ public sealed class BackgammonRules
         var seen = new HashSet<int>();
         for (int i = 0; i < dice.Count; i++)
         {
+            if (!seen.Add(dice[i]))
