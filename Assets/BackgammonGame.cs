@@ -44,3 +44,4 @@ public sealed class BackgammonGame : MonoBehaviour
         for (int y = 0; y < 128; y++)
         {
             float halfWidth = 31.5f * y / 127f;
+            for (int x = 0; x < 64; x++)
