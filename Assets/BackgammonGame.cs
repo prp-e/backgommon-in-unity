@@ -493,7 +493,7 @@ public sealed class BackgammonGame : MonoBehaviour
 
         if (!busy && !rolled && !ComputerTurn)
         {
-            if (Control(42, "Roll dice", true))
+            if (Control(42, opening ? "Starter roll" : "Roll dice", true))
                 StartCoroutine(Roll());
             if (!opening && cube < 64 && (owner < 0 || owner == player) &&
                 Control(219, "Offer double"))
