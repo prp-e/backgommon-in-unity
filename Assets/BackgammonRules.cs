@@ -141,3 +141,4 @@ public sealed class BackgammonRules
             {
                 var next = new BackgammonRules(this);
                 next.Apply(player, move);
+                best = System.Math.Max(best, 1 + next.MaxMoves(player, remaining));
