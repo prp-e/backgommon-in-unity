@@ -14,3 +14,4 @@ public sealed class BackgammonRules
 
         public Move(int from, int to, int die)
         {
+            From = from;
