@@ -157,3 +157,4 @@ public sealed class BackgammonRules
         if (OnBar[loser] > 0)
             return 3;
         for (int i = 0; i < 6; i++)
+            if (Points[Point(winner, i)] * Sign(loser) > 0)
