@@ -18,3 +18,4 @@ public sealed class BackgammonRules
             To = to;
             Die = die;
         }
+    }
