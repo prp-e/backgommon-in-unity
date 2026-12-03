@@ -139,6 +139,7 @@ public sealed class BackgammonGame : MonoBehaviour
             if (move.From != BackgammonRules.Bar && Count(move.From, Computer) == 2)
                 value -= 8;
             if (value <= bestValue)
+                continue;
 
     IEnumerator Roll()
     {
