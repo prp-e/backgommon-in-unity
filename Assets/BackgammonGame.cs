@@ -146,6 +146,7 @@ public sealed class BackgammonGame : MonoBehaviour
         return best;
     }
 
+    void AcceptDouble()
 
     IEnumerator Roll()
     {
