@@ -22,3 +22,4 @@ public sealed class BackgammonGame : MonoBehaviour
     int moving = -1, hiddenPoint = -1;
     bool hit;
 
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
