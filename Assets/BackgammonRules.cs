@@ -32,3 +32,4 @@ public sealed class BackgammonRules
         Points[18] = -5;
     }
 
+    BackgammonRules(BackgammonRules other)
