@@ -297,6 +297,7 @@ public sealed class BackgammonGame : MonoBehaviour
     {
         bool top = point >= 12;
         GUI.color = tint;
+        GUI.DrawTextureWithTexCoords(rect, triangles, new Rect(0, top ? 0 : 1, 1, top ? 1 : -1));
     void OnGUI()
     {
         if (title == null)
