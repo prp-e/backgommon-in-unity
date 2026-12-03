@@ -326,3 +326,4 @@ public sealed class BackgammonGame : MonoBehaviour
         }
         GUI.Label(new Rect(487, 662, 430, 32), "Select a checker, then a highlighted destination.", small);
     }
+}
