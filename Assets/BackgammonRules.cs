@@ -94,3 +94,4 @@ public sealed class BackgammonRules
         Points[move.To] += sign;
     }
 
+    public List<Move> LegalMoves(int player, List<int> dice)
