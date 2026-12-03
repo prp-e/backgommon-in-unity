@@ -231,6 +231,7 @@ public sealed class BackgammonGame : MonoBehaviour
         if (busy)
         {
             center.y -= Mathf.Abs(Mathf.Sin(phase)) * 12;
+            GUIUtility.RotateAroundPivot(Mathf.Sin(phase) * 24, center);
         for (int y = -1; y <= 1; y++)
         for (int x = -1; x <= 1; x++)
         {
