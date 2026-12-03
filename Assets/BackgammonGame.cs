@@ -243,6 +243,7 @@ public sealed class BackgammonGame : MonoBehaviour
         hiddenPoint = move.To;
         travelFrom = Slot(move.From, player, Count(move.From, player) - 1);
         hit = move.To < 24 && Count(move.To, 1 - player) == 1;
+        if (hit)
     Rect PointRect(int point)
     {
         bool top = point >= 12;
