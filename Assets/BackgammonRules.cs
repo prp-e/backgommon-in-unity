@@ -26,3 +26,4 @@ public sealed class BackgammonRules
         Points[12] = 5;
         Points[7] = 3;
         Points[5] = 5;
+        for (int i = 12; i < 24; i++)
