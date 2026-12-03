@@ -141,6 +141,7 @@ public sealed class BackgammonGame : MonoBehaviour
             if (value <= bestValue)
                 continue;
             best = move;
+            bestValue = value;
 
     IEnumerator Roll()
     {
