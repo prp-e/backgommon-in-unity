@@ -198,3 +198,4 @@ public sealed class BackgammonGame : MonoBehaviour
     void Die(Vector2 center, int value)
     {
         if (value == 0)
+            return;
